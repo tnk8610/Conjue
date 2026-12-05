@@ -1,3 +1,7 @@
+## v0.2.1
+
+- Restore quiz scroll position after the mobile keyboard closes; blur the answer field on grading.
+
 ## v0.2.0
 
 - 動詞データベース、検索、指定動詞練習、活用表、群別一覧、カスタム練習。
