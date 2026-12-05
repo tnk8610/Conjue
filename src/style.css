@@ -19,3 +19,19 @@ html,body{overscroll-behavior:none;overflow-x:clip}
 .quiz-actions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:8px;flex:none}.page-quiz .quiz-actions button{width:100%;min-width:0;min-height:38px;padding:8px;font-size:14px}
 
 .word-toggle,.speaker{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+
+/* Desktop quiz: fit the browser content area, not the monitor dimensions. */
+@media (hover:hover) and (pointer:fine){
+  .app.page-quiz{--quiz-row:clamp(32px,calc((100dvh - 340px)/6),40px);--quiz-feedback:clamp(15px,calc((100dvh - 620px)/6 + 15px),30px);min-height:100dvh;padding-block:clamp(6px,1.3dvh,14px);gap:clamp(4px,.85dvh,9px)}
+  .page-quiz:has(.accentgrid){--quiz-row:clamp(30px,calc((100dvh - 400px)/6),40px);--quiz-feedback:clamp(13px,calc((100dvh - 720px)/6 + 15px),27px)}
+  .page-quiz header{min-height:32px;flex:none}
+  .page-quiz .word{flex:none;gap:2px}
+  .page-quiz .word-title{height:clamp(32px,5dvh,48px)}
+  .page-quiz .fields,.page-quiz .accentbar,.page-quiz .score{flex:none}
+  .page-quiz .field label,.page-quiz .inputarea input{height:var(--quiz-row)}
+  .page-quiz .feedback{height:var(--quiz-feedback);line-height:12px;padding:0;scrollbar-width:thin}
+  .page-quiz .accentgrid{padding:3px;gap:3px}
+  .page-quiz .accentgrid button{padding:1px 3px;line-height:1.3}
+  .page-quiz .score{height:18px;line-height:18px}
+  .page-quiz .quiz-actions button{min-height:36px;padding:7px}
+}
