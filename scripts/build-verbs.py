@@ -51,7 +51,7 @@ def verb_group(v):
 
 def convert_verb(v, level, meaning, unknown):
     word = v['verbe']
-    conj, people = {}, {}
+    conj, people, texts = {}, {}, {}
     past = ''
     h_elision = None
     for mode in v['modes']:
@@ -68,6 +68,7 @@ def convert_verb(v, level, meaning, unknown):
                 unknown.add((m,t)); continue
             k = prefix + mapping[t]
             buckets = {p: [] for p in expected(k)}
+            spoken = {}
             for f in tense['formes']:
                 p = person(f.get('pronom'))
                 vals = values(f.get('valeur'))
@@ -81,12 +82,13 @@ def convert_verb(v, level, meaning, unknown):
                     unknown.add((k, 'pronom='+str(f.get('pronom')))); continue
                 for val in vals:
                     if val not in buckets[p]: buckets[p].append(val)
+                if p not in spoken and isinstance(f.get("texte"), str): spoken[p] = f["texte"].strip()
                 if k == 'indicative_present' and p == 'je' and norm(vals[0]).startswith('h'):
                     h_elision = norm(f.get('texte','')).startswith("j'")
             ps = [p for p in buckets if buckets[p]]
             if ps and k not in conj:
-                conj[k] = [buckets[p] for p in ps]; people[k] = ps
-    return dict(id=norm(word), infinitive=word, meaning=meaning, level=level, group=verb_group(v), auxiliary=v.get('auxiliaire',''), pastParticiple=past, conjugations=conj, persons=people, hElision=h_elision)
+                conj[k] = [buckets[p] for p in ps]; people[k] = ps; texts[k] = [spoken.get(p, "") for p in ps]
+    return dict(id=norm(word), infinitive=word, meaning=meaning, level=level, group=verb_group(v), auxiliary=v.get('auxiliaire',''), pastParticiple=past, conjugations=conj, persons=people, texts=texts, hElision=h_elision)
 
 def build(root=ROOT):
     data = root/'data'

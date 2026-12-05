@@ -26,3 +26,6 @@ test('UI and storage named domain imports exist',()=>{
  }
  assert.deepEqual(domain.verbGroups,[1,2,3]);
 });
+
+test('custom levels and directly selected verbs',()=>{const p=[{id:'1',verbId:'aller',level:'A1',group:3,tense:'indicative_present'},{id:'2',verbId:'finir',level:'A2',group:2,tense:'indicative_present'},{id:'3',verbId:'haïr',level:'B2',group:2,tense:'indicative_present'}];assert.deepEqual(candidates(p,'カスタム練習',{...defaults(),selectedLevels:['A1','A2']},[]).map(x=>x.id),['1','2']);assert.deepEqual(candidates(p,'指定動詞の練習',{...defaults(),selectedVerbs:['haïr'],verbGroups:[]},[]).map(x=>x.id),['3']);});
+test('source full text is retained and used for speech',()=>{const [q]=questionsFrom([{id:'aimer',infinitive:'aimer',level:'A1',group:1,conjugations:{indicative_present:[['aime']]},persons:{indicative_present:['je']},texts:{indicative_present:["j'aime"]}}]);assert.equal(domain.spokenForm(q,0),"j'aime");assert.equal(domain.spokenForm({...q,texts:undefined},0),"j'aime");assert.equal(domain.spokenForm({...q,texts:['je hais'],solutions:[['hais']]},0),'je hais');});
