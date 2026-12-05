@@ -11,15 +11,31 @@ export const practiceCategories=[...levels,'カスタム練習','指定動詞の
 export type VerbGroup=typeof verbGroups[number];
 export type Verb={id:string;infinitive:string;meaning:string;level:string;group:VerbGroup;auxiliary:string;pastParticiple:string;persons?:Record<string,string[]>;texts?:Record<string,string[]>;hElision?:boolean|null;conjugations:Record<string,string[][]>};
 export type Question={id:string;verbId:string;infinitive:string;meaning:string;level:string;group:VerbGroup;tense:string;solutions:string[][];personKeys?:string[];texts?:string[];hElision?:boolean|null};
-export type Settings={selectedLevels?:string[];selectedVerbs?:string[];verbGroups:VerbGroup[];tenses:string[];count:number;mode:'random'|'cycle'};
+export type Settings={selectedLevels?:string[];selectedVerbs?:string[];verbGroups:VerbGroup[];tenses:string[];count:number;countType?:'fixed'|'all';mode:'random'|'cycle'};
 export type Result={id:string;question:Question;answers:string[];correct:boolean[];date:string};
 export type Session={id:string;category:string;settings:Settings;questions:Question[];index:number;answers:string[];results:Result[];retry:boolean;finished:boolean};
-export function defaults():Settings{return {selectedLevels:['A1','A2'],selectedVerbs:[],verbGroups:[...verbGroups],tenses:['indicative_present'],count:5,mode:'random'}}
+export function defaults():Settings{return {selectedLevels:['A1','A2'],selectedVerbs:[],verbGroups:[...verbGroups],tenses:['indicative_present'],count:5,countType:'fixed',mode:'random'}}
 export function questionsFrom(verbs:Verb[]):Question[]{return verbs.flatMap(v=>Object.entries(v.conjugations).filter(([t,a])=>tenses.some(x=>x.id===t)&&a.length>0&&a.length<=fieldCount(t)&&(v.persons?.[t]?.length===a.length||a.length===fieldCount(t))&&a.every(x=>x.length&&x.every(y=>typeof y==='string'&&y.trim()))).map(([tense,solutions])=>({id:`${v.id}:${tense}`,verbId:v.id,infinitive:v.infinitive,meaning:v.meaning,level:v.level,group:v.group,tense,solutions,personKeys:v.persons?.[tense],texts:v.texts?.[tense],hElision:v.hElision})));}
 export function fieldCount(t:string){return t==='imperative_present'?3:t==='present_participle'?1:6}
 export function candidates(all:Question[],category:string,s:Settings,weak:string[]){return all.filter(q=>(category==='苦手'?weak.includes(q.id):category==='カスタム練習'?s.selectedLevels?.includes(q.level):category==='指定動詞の練習'?s.selectedVerbs?.includes(q.verbId):q.level===category)&&s.tenses.includes(q.tense)&&(category==='指定動詞の練習'||s.verbGroups.includes(q.group)))}
 export function shuffle<T>(items:T[],rng=Math.random):T[]{const a=[...items];for(let i=a.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a;}
-export function draw(pool:Question[],s:Settings,checks:string[],rng=Math.random){if(!pool.length)return {questions:[],checks:[...checks]};if(s.mode==='random')return {questions:shuffle(Array.from({length:s.count},()=>pool[Math.floor(rng()*pool.length)]),rng),checks:[...checks]};let remaining=pool.filter(q=>!checks.includes(q.id));let updated=[...checks];if(!remaining.length){const ids=new Set(pool.map(q=>q.id));updated=checks.filter(id=>!ids.has(id));remaining=pool}return {questions:shuffle(remaining,rng).slice(0,s.count),checks:updated};}
+export function validCount(n:number){return Number.isSafeInteger(n)&&n>0&&n<=0xffffffff;}
+export function plannedCount(pool:Question[],s:Settings,checks:string[]){
+ if(!pool.length)return 0;
+ const checked=new Set(checks),remaining=s.mode==='cycle'?pool.filter(q=>!checked.has(q.id)).length:pool.length;
+ const available=remaining||pool.length;
+ if(s.countType==='all')return available;
+ if(!validCount(s.count))return 0;
+ return s.mode==='cycle'?Math.min(s.count,available):s.count;
+}
+export function draw(pool:Question[],s:Settings,checks:string[],rng=Math.random){
+ const count=plannedCount(pool,s,checks);
+ if(!count)return {questions:[],checks:[...checks]};
+ if(s.mode==='random')return {questions:s.countType==='all'?shuffle(pool,rng):shuffle(Array.from({length:count},()=>pool[Math.floor(rng()*pool.length)]),rng),checks:[...checks]};
+ const checked=new Set(checks);let remaining=pool.filter(q=>!checked.has(q.id));let updated=[...checks];
+ if(!remaining.length){const ids=new Set(pool.map(q=>q.id));updated=checks.filter(id=>!ids.has(id));remaining=pool;}
+ return {questions:shuffle(remaining,rng).slice(0,count),checks:updated};
+}
 export function normalize(s:string){return s.normalize('NFC').toLowerCase().trim().replace(/[’‘]/g,"'").replace(/\s+/g,' ')}
 export function grade(q:Question,answers:string[]){return q.solutions.map((forms,i)=>!!normalize(answers[i]||'')&&forms.some(f=>normalize(f)===normalize(answers[i])))}
 export function label(t:string){return tenses.find(x=>x.id===t)?.name||t}

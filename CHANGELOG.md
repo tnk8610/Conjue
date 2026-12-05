@@ -1,3 +1,9 @@
+## v0.2.2
+
+- 出題数の100問制限を撤廃。指定数・全問を選択可能。
+- 全問はランダムで重複なし、1周モードでは残りの問題のみ。周回終了時は従来どおり次の周を開始。
+- 設定保存・旧設定移行・開始前の実出題数表示を追加。
+
 ## v0.2.1
 
 - Restore quiz scroll position after the mobile keyboard closes; blur the answer field on grading.
