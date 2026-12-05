@@ -1,3 +1,8 @@
+## v0.1.2
+- FLELex CEFR A1–C2、レベル別翻訳CSV、conjugaison.appを結合。
+- 非人称・欠如動詞、最終入力欄Enter採点、パネル最大400px。
+- 旧サンプルCSVは生成に使用しない。
+
 # Changelog
 
 ## 0.1.1 — 2026-12-05

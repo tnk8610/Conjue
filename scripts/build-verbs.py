@@ -1,26 +1,128 @@
-import csv,json,sys
+import csv
+import json
+import re
+import unicodedata
 from pathlib import Path
-root=Path(__file__).resolve().parents[1]
-keys=['indicative_present','indicative_passe_compose','indicative_imparfait','indicative_plus_que_parfait','indicative_futur_simple','indicative_futur_anterieur','indicative_passe_simple','indicative_passe_anterieur','conditional_present','conditional_past','subjunctive_present','subjunctive_past','subjunctive_imparfait','subjunctive_plus_que_parfait','imperative_present','present_participle']
-def persons(k): return ['tu','nous','vous'] if k=='imperative_present' else ['form'] if k=='present_participle' else ['je','tu','il','nous','vous','ils']
-cols=['動詞','難易度','日本語訳','種類','助動詞','過去分詞']+[f'{k}_{p}' for k in keys for p in persons(k)]
-def convert(source):
- out=[]; seen=set()
- with open(source,encoding='utf-8-sig',newline='') as f:
-  reader=csv.DictReader(f)
-  if not set(cols)<=set(reader.fieldnames or []): raise ValueError('Missing columns')
-  for row in reader:
-   v=row['動詞'].strip(); level=row['難易度']; typ=row['種類']; aux=row['助動詞']
-   if not v or v in seen or level not in ['基本','初級','中級1','中級2','上級'] or typ not in ['er','ir','re','irregular'] or aux not in ['avoir','être']: raise ValueError(f'Invalid row: {v}')
-   seen.add(v); conj={}
-   for k in keys:
-    fields=[row[f'{k}_{p}'].strip() for p in persons(k)]
-    if any(fields) and not all(fields): raise ValueError(f'Incomplete table: {v} {k}')
-    if all(fields):
-     conj[k]=[[x.strip() for x in field.split('|') if x.strip()] for field in fields]
-     if not all(conj[k]): raise ValueError(f'Empty answer: {v} {k}')
-   if not conj: raise ValueError(f'No conjugations: {v}')
-   out.append(dict(id=v,infinitive=v,meaning=row['日本語訳'],level=level,type=typ,auxiliary=aux,pastParticiple=row['過去分詞'],conjugations=conj))
- (root/'src/verbs.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
- print(f'{len(out)} verbs, {sum(len(v["conjugations"]) for v in out)} questions')
-if __name__=='__main__': convert(Path(sys.argv[1]) if len(sys.argv)>1 else root/'data/verbs.csv')
+
+ROOT = Path(__file__).resolve().parents[1]
+LEVELS = ('A1', 'A2', 'B1', 'B2', 'C1', 'C2')
+PERSONS = ['je', 'tu', 'il', 'nous', 'vous', 'ils']
+MODES = {
+    'indicatif': ('indicative_', {'présent':'present','passé composé':'passe_compose','imparfait':'imparfait','plus-que-parfait':'plus_que_parfait','futur simple':'futur_simple','futur antérieur':'futur_anterieur','passé simple':'passe_simple','passé antérieur':'passe_anterieur'}),
+    'conditionnel': ('conditional_', {'présent':'present','passé':'past','passé première forme':'past','passé 1re forme':'past','passé 1ère forme':'past','passé (1re forme)':'past','passé (1ère forme)':'past','passé (première forme)':'past'}),
+    'subjonctif': ('subjunctive_', {'présent':'present','passé':'past','imparfait':'imparfait','plus-que-parfait':'plus_que_parfait'}),
+    'impératif': ('imperative_', {'présent':'present'}),
+    'participe': ('', {'présent':'present_participle','participe présent':'present_participle'}),
+}
+
+def norm(s):
+    return unicodedata.normalize('NFC', str(s)).strip().lower().replace('’', "'").replace('‘', "'")
+
+def rows(path, delimiter=','):
+    with path.open(encoding='utf-8-sig', newline='') as f:
+        yield from csv.DictReader(f, delimiter=delimiter)
+
+def expected(key):
+    return ['tu','nous','vous'] if key == 'imperative_present' else ['form'] if key == 'present_participle' else PERSONS
+
+def person(p):
+    p = norm(p or '')
+    p = re.sub(r"^qu(?:e\s+|')", '', p)
+    aliases = {"j'":'je','elle':'il','on':'il','elles':'ils','il/elle':'il','ils/elles':'ils','il / elle':'il','ils / elles':'ils','il, elle':'il','ils, elles':'ils'}
+    return aliases.get(p,p)
+
+def values(raw):
+    if not isinstance(raw, str):
+        return []
+    raw = raw.strip()
+    if not raw or raw.lower() in {'-','–','—','−','…','...','n/a','non usité','inexistant'}:
+        return []
+    return [raw]
+
+def convert_verb(v, level, meaning, unknown):
+    word = v['verbe']
+    conj, people = {}, {}
+    past = ''
+    h_elision = None
+    for mode in v['modes']:
+        m = norm(mode['mode'])
+        for tense in mode['temps']:
+            t = norm(tense['nom'])
+            if m == 'participe' and t in {'passé','participe passé'}:
+                for f in tense['formes']:
+                    vals = values(f.get('valeur'))
+                    if vals:
+                        past = vals[0]; break
+            prefix, mapping = MODES.get(m, ('', {}))
+            if t not in mapping:
+                unknown.add((m,t)); continue
+            k = prefix + mapping[t]
+            buckets = {p: [] for p in expected(k)}
+            for f in tense['formes']:
+                p = person(f.get('pronom'))
+                vals = values(f.get('valeur'))
+                if not vals: continue
+                if k == 'present_participle': p = 'form'
+                if k == 'imperative_present' and p not in buckets:
+                    text = norm(f.get('texte',''))
+                    for suffix, subject in [('-toi','tu'),('-nous','nous'),('-vous','vous')]:
+                        if text.endswith(suffix): p = subject; break
+                if p not in buckets:
+                    unknown.add((k, 'pronom='+str(f.get('pronom')))); continue
+                for val in vals:
+                    if val not in buckets[p]: buckets[p].append(val)
+                if k == 'indicative_present' and p == 'je' and norm(vals[0]).startswith('h'):
+                    h_elision = norm(f.get('texte','')).startswith("j'")
+            ps = [p for p in buckets if buckets[p]]
+            if ps and k not in conj:
+                conj[k] = [buckets[p] for p in ps]; people[k] = ps
+    stem = norm(word)
+    group = str(v.get('groupe',''))
+    typ = 'er' if group == '1' else 'ir' if group == '2' else 're' if group == '3' and stem.endswith('re') and stem.removesuffix('re') in {'vend','attend','entend','rend','perd','descend','répond','défend','dépend','fond','mord','tord','pend','prétend','répand','confond','suspend','tend','étend','détend','distend','correspond','revend'} else 'irregular'
+    return dict(id=norm(word), infinitive=word, meaning=meaning, level=level, type=typ, auxiliary=v.get('auxiliaire',''), pastParticiple=past, conjugations=conj, persons=people, hElision=h_elision)
+
+def build(root=ROOT):
+    data = root/'data'
+    lex = data/'flelex'/'FleLex_TT_Beacco.tsv'
+    words = {}
+    for row in rows(lex, '\t'):
+        if row['tag'] != 'VER' or row['level'] not in LEVELS: continue
+        key = norm(row['word'])
+        if key in words and words[key] != row['level']: raise ValueError(f'Conflicting levels: {key}')
+        words[key] = row['level']
+    translations = {}
+    for level in LEVELS:
+        found = set()
+        for row in rows(data/'translations'/f'translations-{level}.csv'):
+            key = norm(row['infinitive']); meaning = row['meaning'].strip()
+            if key in found or not meaning or words.get(key) != level: raise ValueError(f'Invalid translation: {level}: {key}')
+            found.add(key); translations[key] = meaning
+        missing = {k for k,l in words.items() if l==level} - found
+        if missing: raise ValueError(f'Missing translations {level}: {sorted(missing)}')
+    source = {}
+    for letter in 'abcdefghijklmnopqrstuvwxyz':
+        path = data/'conjugaison-app'/f'conjugaisons-{letter}.json'
+        obj = json.loads(path.read_text(encoding='utf-8-sig'))
+        if len(obj['verbes']) != obj['nombre_verbes']: raise ValueError(f'Count mismatch: {path}')
+        for v in obj['verbes']:
+            key = norm(v['verbe'])
+            if key in source and source[key] != v: raise ValueError(f'Duplicate conjugation: {key}')
+            source[key] = v
+    out=[]; missing=[]; empty=[]; unknown=set()
+    for word, level in words.items():
+        if word not in source:
+            missing.append((word,level)); continue
+        v=convert_verb(source[word],level,translations[word],unknown)
+        if not v['conjugations']: empty.append((word,level)); continue
+        out.append(v)
+    if not out: raise ValueError('No matching verbs')
+    out.sort(key=lambda v:(LEVELS.index(v['level']),v['infinitive']))
+    report={'source_verbs':len(source),'flelex_verbs':len(words),'matched_verbs':len(out),'questions':sum(len(v['conjugations']) for v in out),'levels':{l:sum(v['level']==l for v in out) for l in LEVELS},'unmatched':missing,'no_supported_forms':empty,'unmapped_labels':sorted(unknown)}
+    dest=root/'src'/'verbs.json'; tmp=dest.with_suffix('.json.tmp')
+    tmp.write_text(json.dumps(out,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8'); tmp.replace(dest)
+    (data/'build-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    print(f'{len(out)} verbs, {report["questions"]} questions; unmatched: {len(missing)}, no supported forms: {len(empty)}')
+    print('Report: data/build-report.json')
+    return report
+
+if __name__ == '__main__': build()
