@@ -76,10 +76,7 @@ def convert_verb(v, level, meaning, unknown):
             ps = [p for p in buckets if buckets[p]]
             if ps and k not in conj:
                 conj[k] = [buckets[p] for p in ps]; people[k] = ps
-    stem = norm(word)
-    group = str(v.get('groupe',''))
-    typ = 'er' if group == '1' else 'ir' if group == '2' else 're' if group == '3' and stem.endswith('re') and stem.removesuffix('re') in {'vend','attend','entend','rend','perd','descend','répond','défend','dépend','fond','mord','tord','pend','prétend','répand','confond','suspend','tend','étend','détend','distend','correspond','revend'} else 'irregular'
-    return dict(id=norm(word), infinitive=word, meaning=meaning, level=level, type=typ, auxiliary=v.get('auxiliaire',''), pastParticiple=past, conjugations=conj, persons=people, hElision=h_elision)
+    return dict(id=norm(word), infinitive=word, meaning=meaning, level=level, auxiliary=v.get('auxiliaire',''), pastParticiple=past, conjugations=conj, persons=people, hElision=h_elision)
 
 def build(root=ROOT):
     data = root/'data'

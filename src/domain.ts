@@ -6,16 +6,15 @@ export const groups = [
 ] as const;
 export const tenses=groups.flatMap(([g,ts])=>ts.map(([id,n])=>({id,name:g==='分詞'?n:g+n,group:g})));
 export const levels=['A1','A2','B1','B2','C1','C2','苦手'];
-export const types=['er','ir','re','irregular'];
-export type Verb={id:string;infinitive:string;meaning:string;level:string;type:string;auxiliary:string;pastParticiple:string;persons?:Record<string,string[]>;hElision?:boolean|null;conjugations:Record<string,string[][]>};
-export type Question={id:string;verbId:string;infinitive:string;meaning:string;level:string;type:string;tense:string;solutions:string[][];personKeys?:string[];hElision?:boolean|null};
-export type Settings={tenses:string[];types:string[];count:number;mode:'random'|'cycle'};
+export type Verb={id:string;infinitive:string;meaning:string;level:string;auxiliary:string;pastParticiple:string;persons?:Record<string,string[]>;hElision?:boolean|null;conjugations:Record<string,string[][]>};
+export type Question={id:string;verbId:string;infinitive:string;meaning:string;level:string;tense:string;solutions:string[][];personKeys?:string[];hElision?:boolean|null};
+export type Settings={tenses:string[];count:number;mode:'random'|'cycle'};
 export type Result={id:string;question:Question;answers:string[];correct:boolean[];date:string};
 export type Session={id:string;category:string;settings:Settings;questions:Question[];index:number;answers:string[];results:Result[];retry:boolean;finished:boolean};
-export function defaults():Settings{return {tenses:['indicative_present'],types:[...types],count:5,mode:'random'}}
-export function questionsFrom(verbs:Verb[]):Question[]{return verbs.flatMap(v=>Object.entries(v.conjugations).filter(([t,a])=>tenses.some(x=>x.id===t)&&a.length>0&&a.length<=fieldCount(t)&&(v.persons?.[t]?.length===a.length||a.length===fieldCount(t))&&a.every(x=>x.length&&x.every(y=>typeof y==='string'&&y.trim()))).map(([tense,solutions])=>({id:`${v.id}:${tense}`,verbId:v.id,infinitive:v.infinitive,meaning:v.meaning,level:v.level,type:v.type,tense,solutions,personKeys:v.persons?.[tense],hElision:v.hElision})));}
+export function defaults():Settings{return {tenses:['indicative_present'],count:5,mode:'random'}}
+export function questionsFrom(verbs:Verb[]):Question[]{return verbs.flatMap(v=>Object.entries(v.conjugations).filter(([t,a])=>tenses.some(x=>x.id===t)&&a.length>0&&a.length<=fieldCount(t)&&(v.persons?.[t]?.length===a.length||a.length===fieldCount(t))&&a.every(x=>x.length&&x.every(y=>typeof y==='string'&&y.trim()))).map(([tense,solutions])=>({id:`${v.id}:${tense}`,verbId:v.id,infinitive:v.infinitive,meaning:v.meaning,level:v.level,tense,solutions,personKeys:v.persons?.[tense],hElision:v.hElision})));}
 export function fieldCount(t:string){return t==='imperative_present'?3:t==='present_participle'?1:6}
-export function candidates(all:Question[],category:string,s:Settings,weak:string[]){return all.filter(q=>(category==='苦手'?weak.includes(q.id):q.level===category)&&s.types.includes(q.type)&&s.tenses.includes(q.tense))}
+export function candidates(all:Question[],category:string,s:Settings,weak:string[]){return all.filter(q=>(category==='苦手'?weak.includes(q.id):q.level===category)&&s.tenses.includes(q.tense))}
 export function shuffle<T>(items:T[],rng=Math.random):T[]{const a=[...items];for(let i=a.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a;}
 export function draw(pool:Question[],s:Settings,checks:string[],rng=Math.random){if(!pool.length)return {questions:[],checks:[...checks]};if(s.mode==='random')return {questions:shuffle(Array.from({length:s.count},()=>pool[Math.floor(rng()*pool.length)]),rng),checks:[...checks]};let remaining=pool.filter(q=>!checks.includes(q.id));let updated=[...checks];if(!remaining.length){const ids=new Set(pool.map(q=>q.id));updated=checks.filter(id=>!ids.has(id));remaining=pool}return {questions:shuffle(remaining,rng).slice(0,s.count),checks:updated};}
 export function normalize(s:string){return s.normalize('NFC').toLowerCase().trim().replace(/[’‘]/g,"'").replace(/\s+/g,' ')}
@@ -24,6 +23,6 @@ export function label(t:string){return tenses.find(x=>x.id===t)?.name||t}
 // Aspirated h in common verb stems; extend with the vocabulary as needed.
 const aspiratedH=/^(?:haï|hai(?:s|t|ss|r)|ha(?:ch|let|l[eo]n|mp|nt|pp|cel|rd|rpon|t|uss|vr)|henn|heurt|hiss|ho(?:ch|ng|nt|quet|rl|uss)|hu(?:ch|l|r))/i;
 export function elidesJe(answer:string){const a=answer.trim().normalize('NFC');return /^[aàâäæeéèêëiîïoôöœuùûüyÿ]/i.test(a)||(/^h/i.test(a)&&!aspiratedH.test(a));}
-export function persons(q:Question,answers:string[]=[]){if(q.tense==='present_participle')return [''];const keys=q.personKeys||(q.tense==='imperative_present'?['tu','nous','vous']:['je','tu','il','nous','vous','ils']);return keys.map((p,i)=>{const a=(answers[i]||'').trim();const elide=/^h/i.test(a)&&q.hElision!=null&&q.tense==='indicative_present'?q.hElision:elidesJe(a);const subject=p==='je'&&elide?"j'":p;return q.tense.startsWith('subjunctive')?(p==='il'||p==='ils'?'qu’'+subject:'que '+subject):subject;});}
+export function persons(q:Question,answers:string[]=[]){if(q.tense==='present_participle')return [''];const keys=q.personKeys||(q.tense==='imperative_present'?['tu','nous','vous']:['je','tu','il','nous','vous','ils']);return keys.map((p,i)=>{const a=(answers[i]||'').trim();const elide=/^h/i.test(a)&&q.hElision!=null?q.hElision:elidesJe(a);const subject=p==='je'&&elide?"j'":p;return q.tense.startsWith('subjunctive')?(p==='il'||p==='ils'?'qu’'+subject:'que '+subject):subject;});}
 export function copyTail(source:string,target:string){const parts=source.trim().split(/[\s'’‘]+/u).filter(Boolean);const tail=parts.at(-1);if(!tail||/[\s'’‘]$/.test(source.trim()))return target;return target+(!target||/[\s'’‘]$/.test(target)?'':' ')+tail;}
 export function totals(results:Result[]){return results.reduce((a,r)=>({correct:a.correct+r.correct.filter(Boolean).length,total:a.total+r.correct.length}),{correct:0,total:0})}
