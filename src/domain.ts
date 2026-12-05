@@ -13,7 +13,7 @@ export type Verb={id:string;infinitive:string;meaning:string;level:string;group:
 export type Question={id:string;verbId:string;infinitive:string;meaning:string;level:string;group:VerbGroup;tense:string;solutions:string[][];personKeys?:string[];texts?:string[];hElision?:boolean|null};
 export type Settings={selectedLevels?:string[];selectedVerbs?:string[];verbGroups:VerbGroup[];tenses:string[];count:number;countType?:'fixed'|'all';mode:'random'|'cycle'};
 export type Result={id:string;question:Question;answers:string[];correct:boolean[];date:string};
-export type Session={id:string;category:string;settings:Settings;questions:Question[];index:number;answers:string[];results:Result[];retry:boolean;finished:boolean};
+export type Session={id:string;category:string;settings:Settings;questions:Question[];index:number;answers:string[];results:Result[];draftAnswers?:string[];retry:boolean;finished:boolean};
 export function defaults():Settings{return {selectedLevels:['A1','A2'],selectedVerbs:[],verbGroups:[...verbGroups],tenses:['indicative_present'],count:5,countType:'fixed',mode:'random'}}
 export function questionsFrom(verbs:Verb[]):Question[]{return verbs.flatMap(v=>Object.entries(v.conjugations).filter(([t,a])=>tenses.some(x=>x.id===t)&&a.length>0&&a.length<=fieldCount(t)&&(v.persons?.[t]?.length===a.length||a.length===fieldCount(t))&&a.every(x=>x.length&&x.every(y=>typeof y==='string'&&y.trim()))).map(([tense,solutions])=>({id:`${v.id}:${tense}`,verbId:v.id,infinitive:v.infinitive,meaning:v.meaning,level:v.level,group:v.group,tense,solutions,personKeys:v.persons?.[tense],texts:v.texts?.[tense],hElision:v.hElision})));}
 export function fieldCount(t:string){return t==='imperative_present'?3:t==='present_participle'?1:6}
@@ -47,3 +47,12 @@ export function copyTail(source:string,target:string){const parts=source.trim().
 export function totals(results:Result[]){return results.reduce((a,r)=>({correct:a.correct+r.correct.filter(Boolean).length,total:a.total+r.correct.length}),{correct:0,total:0})}
 
 export function spokenForm(q:Question,i:number){const source=q.texts?.[i];if(source)return source;const f=q.solutions[i][0];if(q.tense==='imperative_present'||q.tense==='present_participle')return f;const a=q.solutions.map(x=>x[0]);const p=persons(q,a)[i];return p+(p.endsWith("'" )||p.endsWith("’")?'':' ')+f;}
+
+// Results are a contiguous, immutable prefix; only the first ungraded question has a draft.
+export function moveSession(session:Session,delta:-1|1):Session {
+ const frontier=Math.min(session.results.length,session.questions.length-1);
+ const target=session.index+delta;
+ if(session.finished||target<0||target>frontier||target>=session.questions.length)return session;
+ const draft=session.index===session.results.length?[...session.answers]:session.draftAnswers??[];
+ return {...session,index:target,answers:[...(session.results[target]?.answers??draft)],draftAnswers:target===session.results.length?undefined:draft};
+}
