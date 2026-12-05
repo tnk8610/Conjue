@@ -21,5 +21,9 @@ export function draw(pool:Question[],s:Settings,checks:string[],rng=Math.random)
 export function normalize(s:string){return s.normalize('NFC').toLowerCase().trim().replace(/[’‘]/g,"'").replace(/\s+/g,' ')}
 export function grade(q:Question,answers:string[]){return q.solutions.map((forms,i)=>!!normalize(answers[i]||'')&&forms.some(f=>normalize(f)===normalize(answers[i])))}
 export function label(t:string){return tenses.find(x=>x.id===t)?.name||t}
-export function persons(q:Question){if(q.tense==='imperative_present')return ['tu','nous','vous'];if(q.tense==='present_participle')return [''];let a=['je','tu','il','nous','vous','ils'];if(/^[aeiouyàâäéèêëîïôöùûüœ]/i.test(q.solutions[0][0]))a[0]='j’';if(q.tense.startsWith('subjunctive'))a=a.map((p,i)=>i===2||i===5?'qu’'+p:'que '+p);return a;}
+// Aspirated h in common verb stems; extend with the vocabulary as needed.
+const aspiratedH=/^(?:haï|hai(?:s|t|ss|r)|ha(?:ch|let|l[eo]n|mp|nt|pp|cel|rd|rpon|t|uss|vr)|henn|heurt|hiss|ho(?:ch|ng|nt|quet|rl|uss)|hu(?:ch|l|r))/i;
+export function elidesJe(answer:string){const a=answer.trim().normalize('NFC');return /^[aàâäæeéèêëiîïoôöœuùûüyÿ]/i.test(a)||(/^h/i.test(a)&&!aspiratedH.test(a));}
+export function persons(q:Question,answers:string[]=[]){if(q.tense==='imperative_present')return ['tu','nous','vous'];if(q.tense==='present_participle')return [''];let a=[elidesJe(answers[0]||'')?"j'":'je','tu','il','nous','vous','ils'];if(q.tense.startsWith('subjunctive'))a=a.map((p,i)=>i===2||i===5?'qu’'+p:'que '+p);return a;}
+export function copyTail(source:string,target:string){const parts=source.trim().split(/[\s'’‘]+/u).filter(Boolean);const tail=parts.at(-1);if(!tail||/[\s'’‘]$/.test(source.trim()))return target;return target+(!target||/[\s'’‘]$/.test(target)?'':' ')+tail;}
 export function totals(results:Result[]){return results.reduce((a,r)=>({correct:a.correct+r.correct.filter(Boolean).length,total:a.total+r.correct.length}),{correct:0,total:0})}
