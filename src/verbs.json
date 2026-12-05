@@ -1,0 +1,3993 @@
+[
+  {
+    "id": "parler",
+    "infinitive": "parler",
+    "meaning": "話す",
+    "level": "基本",
+    "type": "er",
+    "auxiliary": "avoir",
+    "pastParticiple": "parlé",
+    "conjugations": {
+      "indicative_present": [
+        [
+          "parle"
+        ],
+        [
+          "parles"
+        ],
+        [
+          "parle"
+        ],
+        [
+          "parlons"
+        ],
+        [
+          "parlez"
+        ],
+        [
+          "parlent"
+        ]
+      ],
+      "indicative_passe_compose": [
+        [
+          "ai parlé"
+        ],
+        [
+          "as parlé"
+        ],
+        [
+          "a parlé"
+        ],
+        [
+          "avons parlé"
+        ],
+        [
+          "avez parlé"
+        ],
+        [
+          "ont parlé"
+        ]
+      ],
+      "indicative_imparfait": [
+        [
+          "parlais"
+        ],
+        [
+          "parlais"
+        ],
+        [
+          "parlait"
+        ],
+        [
+          "parlions"
+        ],
+        [
+          "parliez"
+        ],
+        [
+          "parlaient"
+        ]
+      ],
+      "indicative_plus_que_parfait": [
+        [
+          "avais parlé"
+        ],
+        [
+          "avais parlé"
+        ],
+        [
+          "avait parlé"
+        ],
+        [
+          "avions parlé"
+        ],
+        [
+          "aviez parlé"
+        ],
+        [
+          "avaient parlé"
+        ]
+      ],
+      "indicative_futur_simple": [
+        [
+          "parlerai"
+        ],
+        [
+          "parleras"
+        ],
+        [
+          "parlera"
+        ],
+        [
+          "parlerons"
+        ],
+        [
+          "parlerez"
+        ],
+        [
+          "parleront"
+        ]
+      ],
+      "indicative_futur_anterieur": [
+        [
+          "aurai parlé"
+        ],
+        [
+          "auras parlé"
+        ],
+        [
+          "aura parlé"
+        ],
+        [
+          "aurons parlé"
+        ],
+        [
+          "aurez parlé"
+        ],
+        [
+          "auront parlé"
+        ]
+      ],
+      "indicative_passe_simple": [
+        [
+          "parlai"
+        ],
+        [
+          "parlas"
+        ],
+        [
+          "parla"
+        ],
+        [
+          "parlâmes"
+        ],
+        [
+          "parlâtes"
+        ],
+        [
+          "parlèrent"
+        ]
+      ],
+      "indicative_passe_anterieur": [
+        [
+          "eus parlé"
+        ],
+        [
+          "eus parlé"
+        ],
+        [
+          "eut parlé"
+        ],
+        [
+          "eûmes parlé"
+        ],
+        [
+          "eûtes parlé"
+        ],
+        [
+          "eurent parlé"
+        ]
+      ],
+      "conditional_present": [
+        [
+          "parlerais"
+        ],
+        [
+          "parlerais"
+        ],
+        [
+          "parlerait"
+        ],
+        [
+          "parlerions"
+        ],
+        [
+          "parleriez"
+        ],
+        [
+          "parleraient"
+        ]
+      ],
+      "conditional_past": [
+        [
+          "aurais parlé"
+        ],
+        [
+          "aurais parlé"
+        ],
+        [
+          "aurait parlé"
+        ],
+        [
+          "aurions parlé"
+        ],
+        [
+          "auriez parlé"
+        ],
+        [
+          "auraient parlé"
+        ]
+      ],
+      "subjunctive_present": [
+        [
+          "parle"
+        ],
+        [
+          "parles"
+        ],
+        [
+          "parle"
+        ],
+        [
+          "parlions"
+        ],
+        [
+          "parliez"
+        ],
+        [
+          "parlent"
+        ]
+      ],
+      "subjunctive_past": [
+        [
+          "aie parlé"
+        ],
+        [
+          "aies parlé"
+        ],
+        [
+          "ait parlé"
+        ],
+        [
+          "ayons parlé"
+        ],
+        [
+          "ayez parlé"
+        ],
+        [
+          "aient parlé"
+        ]
+      ],
+      "subjunctive_imparfait": [
+        [
+          "parlasse"
+        ],
+        [
+          "parlasses"
+        ],
+        [
+          "parlât"
+        ],
+        [
+          "parlassions"
+        ],
+        [
+          "parlassiez"
+        ],
+        [
+          "parlassent"
+        ]
+      ],
+      "subjunctive_plus_que_parfait": [
+        [
+          "eusse parlé"
+        ],
+        [
+          "eusses parlé"
+        ],
+        [
+          "eût parlé"
+        ],
+        [
+          "eussions parlé"
+        ],
+        [
+          "eussiez parlé"
+        ],
+        [
+          "eussent parlé"
+        ]
+      ],
+      "imperative_present": [
+        [
+          "parle"
+        ],
+        [
+          "parlons"
+        ],
+        [
+          "parlez"
+        ]
+      ],
+      "present_participle": [
+        [
+          "parlant"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "aimer",
+    "infinitive": "aimer",
+    "meaning": "好む",
+    "level": "基本",
+    "type": "er",
+    "auxiliary": "avoir",
+    "pastParticiple": "aimé",
+    "conjugations": {
+      "indicative_present": [
+        [
+          "aime"
+        ],
+        [
+          "aimes"
+        ],
+        [
+          "aime"
+        ],
+        [
+          "aimons"
+        ],
+        [
+          "aimez"
+        ],
+        [
+          "aiment"
+        ]
+      ],
+      "indicative_passe_compose": [
+        [
+          "ai aimé"
+        ],
+        [
+          "as aimé"
+        ],
+        [
+          "a aimé"
+        ],
+        [
+          "avons aimé"
+        ],
+        [
+          "avez aimé"
+        ],
+        [
+          "ont aimé"
+        ]
+      ],
+      "indicative_imparfait": [
+        [
+          "aimais"
+        ],
+        [
+          "aimais"
+        ],
+        [
+          "aimait"
+        ],
+        [
+          "aimions"
+        ],
+        [
+          "aimiez"
+        ],
+        [
+          "aimaient"
+        ]
+      ],
+      "indicative_plus_que_parfait": [
+        [
+          "avais aimé"
+        ],
+        [
+          "avais aimé"
+        ],
+        [
+          "avait aimé"
+        ],
+        [
+          "avions aimé"
+        ],
+        [
+          "aviez aimé"
+        ],
+        [
+          "avaient aimé"
+        ]
+      ],
+      "indicative_futur_simple": [
+        [
+          "aimerai"
+        ],
+        [
+          "aimeras"
+        ],
+        [
+          "aimera"
+        ],
+        [
+          "aimerons"
+        ],
+        [
+          "aimerez"
+        ],
+        [
+          "aimeront"
+        ]
+      ],
+      "indicative_futur_anterieur": [
+        [
+          "aurai aimé"
+        ],
+        [
+          "auras aimé"
+        ],
+        [
+          "aura aimé"
+        ],
+        [
+          "aurons aimé"
+        ],
+        [
+          "aurez aimé"
+        ],
+        [
+          "auront aimé"
+        ]
+      ],
+      "indicative_passe_simple": [
+        [
+          "aimai"
+        ],
+        [
+          "aimas"
+        ],
+        [
+          "aima"
+        ],
+        [
+          "aimâmes"
+        ],
+        [
+          "aimâtes"
+        ],
+        [
+          "aimèrent"
+        ]
+      ],
+      "indicative_passe_anterieur": [
+        [
+          "eus aimé"
+        ],
+        [
+          "eus aimé"
+        ],
+        [
+          "eut aimé"
+        ],
+        [
+          "eûmes aimé"
+        ],
+        [
+          "eûtes aimé"
+        ],
+        [
+          "eurent aimé"
+        ]
+      ],
+      "conditional_present": [
+        [
+          "aimerais"
+        ],
+        [
+          "aimerais"
+        ],
+        [
+          "aimerait"
+        ],
+        [
+          "aimerions"
+        ],
+        [
+          "aimeriez"
+        ],
+        [
+          "aimeraient"
+        ]
+      ],
+      "conditional_past": [
+        [
+          "aurais aimé"
+        ],
+        [
+          "aurais aimé"
+        ],
+        [
+          "aurait aimé"
+        ],
+        [
+          "aurions aimé"
+        ],
+        [
+          "auriez aimé"
+        ],
+        [
+          "auraient aimé"
+        ]
+      ],
+      "subjunctive_present": [
+        [
+          "aime"
+        ],
+        [
+          "aimes"
+        ],
+        [
+          "aime"
+        ],
+        [
+          "aimions"
+        ],
+        [
+          "aimiez"
+        ],
+        [
+          "aiment"
+        ]
+      ],
+      "subjunctive_past": [
+        [
+          "aie aimé"
+        ],
+        [
+          "aies aimé"
+        ],
+        [
+          "ait aimé"
+        ],
+        [
+          "ayons aimé"
+        ],
+        [
+          "ayez aimé"
+        ],
+        [
+          "aient aimé"
+        ]
+      ],
+      "subjunctive_imparfait": [
+        [
+          "aimasse"
+        ],
+        [
+          "aimasses"
+        ],
+        [
+          "aimât"
+        ],
+        [
+          "aimassions"
+        ],
+        [
+          "aimassiez"
+        ],
+        [
+          "aimassent"
+        ]
+      ],
+      "subjunctive_plus_que_parfait": [
+        [
+          "eusse aimé"
+        ],
+        [
+          "eusses aimé"
+        ],
+        [
+          "eût aimé"
+        ],
+        [
+          "eussions aimé"
+        ],
+        [
+          "eussiez aimé"
+        ],
+        [
+          "eussent aimé"
+        ]
+      ],
+      "imperative_present": [
+        [
+          "aime"
+        ],
+        [
+          "aimons"
+        ],
+        [
+          "aimez"
+        ]
+      ],
+      "present_participle": [
+        [
+          "aimant"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "regarder",
+    "infinitive": "regarder",
+    "meaning": "見る",
+    "level": "初級",
+    "type": "er",
+    "auxiliary": "avoir",
+    "pastParticiple": "regardé",
+    "conjugations": {
+      "indicative_present": [
+        [
+          "regarde"
+        ],
+        [
+          "regardes"
+        ],
+        [
+          "regarde"
+        ],
+        [
+          "regardons"
+        ],
+        [
+          "regardez"
+        ],
+        [
+          "regardent"
+        ]
+      ],
+      "indicative_passe_compose": [
+        [
+          "ai regardé"
+        ],
+        [
+          "as regardé"
+        ],
+        [
+          "a regardé"
+        ],
+        [
+          "avons regardé"
+        ],
+        [
+          "avez regardé"
+        ],
+        [
+          "ont regardé"
+        ]
+      ],
+      "indicative_imparfait": [
+        [
+          "regardais"
+        ],
+        [
+          "regardais"
+        ],
+        [
+          "regardait"
+        ],
+        [
+          "regardions"
+        ],
+        [
+          "regardiez"
+        ],
+        [
+          "regardaient"
+        ]
+      ],
+      "indicative_plus_que_parfait": [
+        [
+          "avais regardé"
+        ],
+        [
+          "avais regardé"
+        ],
+        [
+          "avait regardé"
+        ],
+        [
+          "avions regardé"
+        ],
+        [
+          "aviez regardé"
+        ],
+        [
+          "avaient regardé"
+        ]
+      ],
+      "indicative_futur_simple": [
+        [
+          "regarderai"
+        ],
+        [
+          "regarderas"
+        ],
+        [
+          "regardera"
+        ],
+        [
+          "regarderons"
+        ],
+        [
+          "regarderez"
+        ],
+        [
+          "regarderont"
+        ]
+      ],
+      "indicative_futur_anterieur": [
+        [
+          "aurai regardé"
+        ],
+        [
+          "auras regardé"
+        ],
+        [
+          "aura regardé"
+        ],
+        [
+          "aurons regardé"
+        ],
+        [
+          "aurez regardé"
+        ],
+        [
+          "auront regardé"
+        ]
+      ],
+      "indicative_passe_simple": [
+        [
+          "regardai"
+        ],
+        [
+          "regardas"
+        ],
+        [
+          "regarda"
+        ],
+        [
+          "regardâmes"
+        ],
+        [
+          "regardâtes"
+        ],
+        [
+          "regardèrent"
+        ]
+      ],
+      "indicative_passe_anterieur": [
+        [
+          "eus regardé"
+        ],
+        [
+          "eus regardé"
+        ],
+        [
+          "eut regardé"
+        ],
+        [
+          "eûmes regardé"
+        ],
+        [
+          "eûtes regardé"
+        ],
+        [
+          "eurent regardé"
+        ]
+      ],
+      "conditional_present": [
+        [
+          "regarderais"
+        ],
+        [
+          "regarderais"
+        ],
+        [
+          "regarderait"
+        ],
+        [
+          "regarderions"
+        ],
+        [
+          "regarderiez"
+        ],
+        [
+          "regarderaient"
+        ]
+      ],
+      "conditional_past": [
+        [
+          "aurais regardé"
+        ],
+        [
+          "aurais regardé"
+        ],
+        [
+          "aurait regardé"
+        ],
+        [
+          "aurions regardé"
+        ],
+        [
+          "auriez regardé"
+        ],
+        [
+          "auraient regardé"
+        ]
+      ],
+      "subjunctive_present": [
+        [
+          "regarde"
+        ],
+        [
+          "regardes"
+        ],
+        [
+          "regarde"
+        ],
+        [
+          "regardions"
+        ],
+        [
+          "regardiez"
+        ],
+        [
+          "regardent"
+        ]
+      ],
+      "subjunctive_past": [
+        [
+          "aie regardé"
+        ],
+        [
+          "aies regardé"
+        ],
+        [
+          "ait regardé"
+        ],
+        [
+          "ayons regardé"
+        ],
+        [
+          "ayez regardé"
+        ],
+        [
+          "aient regardé"
+        ]
+      ],
+      "subjunctive_imparfait": [
+        [
+          "regardasse"
+        ],
+        [
+          "regardasses"
+        ],
+        [
+          "regardât"
+        ],
+        [
+          "regardassions"
+        ],
+        [
+          "regardassiez"
+        ],
+        [
+          "regardassent"
+        ]
+      ],
+      "subjunctive_plus_que_parfait": [
+        [
+          "eusse regardé"
+        ],
+        [
+          "eusses regardé"
+        ],
+        [
+          "eût regardé"
+        ],
+        [
+          "eussions regardé"
+        ],
+        [
+          "eussiez regardé"
+        ],
+        [
+          "eussent regardé"
+        ]
+      ],
+      "imperative_present": [
+        [
+          "regarde"
+        ],
+        [
+          "regardons"
+        ],
+        [
+          "regardez"
+        ]
+      ],
+      "present_participle": [
+        [
+          "regardant"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "écouter",
+    "infinitive": "écouter",
+    "meaning": "聴く",
+    "level": "初級",
+    "type": "er",
+    "auxiliary": "avoir",
+    "pastParticiple": "écouté",
+    "conjugations": {
+      "indicative_present": [
+        [
+          "écoute"
+        ],
+        [
+          "écoutes"
+        ],
+        [
+          "écoute"
+        ],
+        [
+          "écoutons"
+        ],
+        [
+          "écoutez"
+        ],
+        [
+          "écoutent"
+        ]
+      ],
+      "indicative_passe_compose": [
+        [
+          "ai écouté"
+        ],
+        [
+          "as écouté"
+        ],
+        [
+          "a écouté"
+        ],
+        [
+          "avons écouté"
+        ],
+        [
+          "avez écouté"
+        ],
+        [
+          "ont écouté"
+        ]
+      ],
+      "indicative_imparfait": [
+        [
+          "écoutais"
+        ],
+        [
+          "écoutais"
+        ],
+        [
+          "écoutait"
+        ],
+        [
+          "écoutions"
+        ],
+        [
+          "écoutiez"
+        ],
+        [
+          "écoutaient"
+        ]
+      ],
+      "indicative_plus_que_parfait": [
+        [
+          "avais écouté"
+        ],
+        [
+          "avais écouté"
+        ],
+        [
+          "avait écouté"
+        ],
+        [
+          "avions écouté"
+        ],
+        [
+          "aviez écouté"
+        ],
+        [
+          "avaient écouté"
+        ]
+      ],
+      "indicative_futur_simple": [
+        [
+          "écouterai"
+        ],
+        [
+          "écouteras"
+        ],
+        [
+          "écoutera"
+        ],
+        [
+          "écouterons"
+        ],
+        [
+          "écouterez"
+        ],
+        [
+          "écouteront"
+        ]
+      ],
+      "indicative_futur_anterieur": [
+        [
+          "aurai écouté"
+        ],
+        [
+          "auras écouté"
+        ],
+        [
+          "aura écouté"
+        ],
+        [
+          "aurons écouté"
+        ],
+        [
+          "aurez écouté"
+        ],
+        [
+          "auront écouté"
+        ]
+      ],
+      "indicative_passe_simple": [
+        [
+          "écoutai"
+        ],
+        [
+          "écoutas"
+        ],
+        [
+          "écouta"
+        ],
+        [
+          "écoutâmes"
+        ],
+        [
+          "écoutâtes"
+        ],
+        [
+          "écoutèrent"
+        ]
+      ],
+      "indicative_passe_anterieur": [
+        [
+          "eus écouté"
+        ],
+        [
+          "eus écouté"
+        ],
+        [
+          "eut écouté"
+        ],
+        [
+          "eûmes écouté"
+        ],
+        [
+          "eûtes écouté"
+        ],
+        [
+          "eurent écouté"
+        ]
+      ],
+      "conditional_present": [
+        [
+          "écouterais"
+        ],
+        [
+          "écouterais"
+        ],
+        [
+          "écouterait"
+        ],
+        [
+          "écouterions"
+        ],
+        [
+          "écouteriez"
+        ],
+        [
+          "écouteraient"
+        ]
+      ],
+      "conditional_past": [
+        [
+          "aurais écouté"
+        ],
+        [
+          "aurais écouté"
+        ],
+        [
+          "aurait écouté"
+        ],
+        [
+          "aurions écouté"
+        ],
+        [
+          "auriez écouté"
+        ],
+        [
+          "auraient écouté"
+        ]
+      ],
+      "subjunctive_present": [
+        [
+          "écoute"
+        ],
+        [
+          "écoutes"
+        ],
+        [
+          "écoute"
+        ],
+        [
+          "écoutions"
+        ],
+        [
+          "écoutiez"
+        ],
+        [
+          "écoutent"
+        ]
+      ],
+      "subjunctive_past": [
+        [
+          "aie écouté"
+        ],
+        [
+          "aies écouté"
+        ],
+        [
+          "ait écouté"
+        ],
+        [
+          "ayons écouté"
+        ],
+        [
+          "ayez écouté"
+        ],
+        [
+          "aient écouté"
+        ]
+      ],
+      "subjunctive_imparfait": [
+        [
+          "écoutasse"
+        ],
+        [
+          "écoutasses"
+        ],
+        [
+          "écoutât"
+        ],
+        [
+          "écoutassions"
+        ],
+        [
+          "écoutassiez"
+        ],
+        [
+          "écoutassent"
+        ]
+      ],
+      "subjunctive_plus_que_parfait": [
+        [
+          "eusse écouté"
+        ],
+        [
+          "eusses écouté"
+        ],
+        [
+          "eût écouté"
+        ],
+        [
+          "eussions écouté"
+        ],
+        [
+          "eussiez écouté"
+        ],
+        [
+          "eussent écouté"
+        ]
+      ],
+      "imperative_present": [
+        [
+          "écoute"
+        ],
+        [
+          "écoutons"
+        ],
+        [
+          "écoutez"
+        ]
+      ],
+      "present_participle": [
+        [
+          "écoutant"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "chercher",
+    "infinitive": "chercher",
+    "meaning": "探す",
+    "level": "中級1",
+    "type": "er",
+    "auxiliary": "avoir",
+    "pastParticiple": "cherché",
+    "conjugations": {
+      "indicative_present": [
+        [
+          "cherche"
+        ],
+        [
+          "cherches"
+        ],
+        [
+          "cherche"
+        ],
+        [
+          "cherchons"
+        ],
+        [
+          "cherchez"
+        ],
+        [
+          "cherchent"
+        ]
+      ],
+      "indicative_passe_compose": [
+        [
+          "ai cherché"
+        ],
+        [
+          "as cherché"
+        ],
+        [
+          "a cherché"
+        ],
+        [
+          "avons cherché"
+        ],
+        [
+          "avez cherché"
+        ],
+        [
+          "ont cherché"
+        ]
+      ],
+      "indicative_imparfait": [
+        [
+          "cherchais"
+        ],
+        [
+          "cherchais"
+        ],
+        [
+          "cherchait"
+        ],
+        [
+          "cherchions"
+        ],
+        [
+          "cherchiez"
+        ],
+        [
+          "cherchaient"
+        ]
+      ],
+      "indicative_plus_que_parfait": [
+        [
+          "avais cherché"
+        ],
+        [
+          "avais cherché"
+        ],
+        [
+          "avait cherché"
+        ],
+        [
+          "avions cherché"
+        ],
+        [
+          "aviez cherché"
+        ],
+        [
+          "avaient cherché"
+        ]
+      ],
+      "indicative_futur_simple": [
+        [
+          "chercherai"
+        ],
+        [
+          "chercheras"
+        ],
+        [
+          "cherchera"
+        ],
+        [
+          "chercherons"
+        ],
+        [
+          "chercherez"
+        ],
+        [
+          "chercheront"
+        ]
+      ],
+      "indicative_futur_anterieur": [
+        [
+          "aurai cherché"
+        ],
+        [
+          "auras cherché"
+        ],
+        [
+          "aura cherché"
+        ],
+        [
+          "aurons cherché"
+        ],
+        [
+          "aurez cherché"
+        ],
+        [
+          "auront cherché"
+        ]
+      ],
+      "indicative_passe_simple": [
+        [
+          "cherchai"
+        ],
+        [
+          "cherchas"
+        ],
+        [
+          "chercha"
+        ],
+        [
+          "cherchâmes"
+        ],
+        [
+          "cherchâtes"
+        ],
+        [
+          "cherchèrent"
+        ]
+      ],
+      "indicative_passe_anterieur": [
+        [
+          "eus cherché"
+        ],
+        [
+          "eus cherché"
+        ],
+        [
+          "eut cherché"
+        ],
+        [
+          "eûmes cherché"
+        ],
+        [
+          "eûtes cherché"
+        ],
+        [
+          "eurent cherché"
+        ]
+      ],
+      "conditional_present": [
+        [
+          "chercherais"
+        ],
+        [
+          "chercherais"
+        ],
+        [
+          "chercherait"
+        ],
+        [
+          "chercherions"
+        ],
+        [
+          "chercheriez"
+        ],
+        [
+          "chercheraient"
+        ]
+      ],
+      "conditional_past": [
+        [
+          "aurais cherché"
+        ],
+        [
+          "aurais cherché"
+        ],
+        [
+          "aurait cherché"
+        ],
+        [
+          "aurions cherché"
+        ],
+        [
+          "auriez cherché"
+        ],
+        [
+          "auraient cherché"
+        ]
+      ],
+      "subjunctive_present": [
+        [
+          "cherche"
+        ],
+        [
+          "cherches"
+        ],
+        [
+          "cherche"
+        ],
+        [
+          "cherchions"
+        ],
+        [
+          "cherchiez"
+        ],
+        [
+          "cherchent"
+        ]
+      ],
+      "subjunctive_past": [
+        [
+          "aie cherché"
+        ],
+        [
+          "aies cherché"
+        ],
+        [
+          "ait cherché"
+        ],
+        [
+          "ayons cherché"
+        ],
+        [
+          "ayez cherché"
+        ],
+        [
+          "aient cherché"
+        ]
+      ],
+      "subjunctive_imparfait": [
+        [
+          "cherchasse"
+        ],
+        [
+          "cherchasses"
+        ],
+        [
+          "cherchât"
+        ],
+        [
+          "cherchassions"
+        ],
+        [
+          "cherchassiez"
+        ],
+        [
+          "cherchassent"
+        ]
+      ],
+      "subjunctive_plus_que_parfait": [
+        [
+          "eusse cherché"
+        ],
+        [
+          "eusses cherché"
+        ],
+        [
+          "eût cherché"
+        ],
+        [
+          "eussions cherché"
+        ],
+        [
+          "eussiez cherché"
+        ],
+        [
+          "eussent cherché"
+        ]
+      ],
+      "imperative_present": [
+        [
+          "cherche"
+        ],
+        [
+          "cherchons"
+        ],
+        [
+          "cherchez"
+        ]
+      ],
+      "present_participle": [
+        [
+          "cherchant"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "observer",
+    "infinitive": "observer",
+    "meaning": "観察する",
+    "level": "中級2",
+    "type": "er",
+    "auxiliary": "avoir",
+    "pastParticiple": "observé",
+    "conjugations": {
+      "indicative_present": [
+        [
+          "observe"
+        ],
+        [
+          "observes"
+        ],
+        [
+          "observe"
+        ],
+        [
+          "observons"
+        ],
+        [
+          "observez"
+        ],
+        [
+          "observent"
+        ]
+      ],
+      "indicative_passe_compose": [
+        [
+          "ai observé"
+        ],
+        [
+          "as observé"
+        ],
+        [
+          "a observé"
+        ],
+        [
+          "avons observé"
+        ],
+        [
+          "avez observé"
+        ],
+        [
+          "ont observé"
+        ]
+      ],
+      "indicative_imparfait": [
+        [
+          "observais"
+        ],
+        [
+          "observais"
+        ],
+        [
+          "observait"
+        ],
+        [
+          "observions"
+        ],
+        [
+          "observiez"
+        ],
+        [
+          "observaient"
+        ]
+      ],
+      "indicative_plus_que_parfait": [
+        [
+          "avais observé"
+        ],
+        [
+          "avais observé"
+        ],
+        [
+          "avait observé"
+        ],
+        [
+          "avions observé"
+        ],
+        [
+          "aviez observé"
+        ],
+        [
+          "avaient observé"
+        ]
+      ],
+      "indicative_futur_simple": [
+        [
+          "observerai"
+        ],
+        [
+          "observeras"
+        ],
+        [
+          "observera"
+        ],
+        [
+          "observerons"
+        ],
+        [
+          "observerez"
+        ],
+        [
+          "observeront"
+        ]
+      ],
+      "indicative_futur_anterieur": [
+        [
+          "aurai observé"
+        ],
+        [
+          "auras observé"
+        ],
+        [
+          "aura observé"
+        ],
+        [
+          "aurons observé"
+        ],
+        [
+          "aurez observé"
+        ],
+        [
+          "auront observé"
+        ]
+      ],
+      "indicative_passe_simple": [
+        [
+          "observai"
+        ],
+        [
+          "observas"
+        ],
+        [
+          "observa"
+        ],
+        [
+          "observâmes"
+        ],
+        [
+          "observâtes"
+        ],
+        [
+          "observèrent"
+        ]
+      ],
+      "indicative_passe_anterieur": [
+        [
+          "eus observé"
+        ],
+        [
+          "eus observé"
+        ],
+        [
+          "eut observé"
+        ],
+        [
+          "eûmes observé"
+        ],
+        [
+          "eûtes observé"
+        ],
+        [
+          "eurent observé"
+        ]
+      ],
+      "conditional_present": [
+        [
+          "observerais"
+        ],
+        [
+          "observerais"
+        ],
+        [
+          "observerait"
+        ],
+        [
+          "observerions"
+        ],
+        [
+          "observeriez"
+        ],
+        [
+          "observeraient"
+        ]
+      ],
+      "conditional_past": [
+        [
+          "aurais observé"
+        ],
+        [
+          "aurais observé"
+        ],
+        [
+          "aurait observé"
+        ],
+        [
+          "aurions observé"
+        ],
+        [
+          "auriez observé"
+        ],
+        [
+          "auraient observé"
+        ]
+      ],
+      "subjunctive_present": [
+        [
+          "observe"
+        ],
+        [
+          "observes"
+        ],
+        [
+          "observe"
+        ],
+        [
+          "observions"
+        ],
+        [
+          "observiez"
+        ],
+        [
+          "observent"
+        ]
+      ],
+      "subjunctive_past": [
+        [
+          "aie observé"
+        ],
+        [
+          "aies observé"
+        ],
+        [
+          "ait observé"
+        ],
+        [
+          "ayons observé"
+        ],
+        [
+          "ayez observé"
+        ],
+        [
+          "aient observé"
+        ]
+      ],
+      "subjunctive_imparfait": [
+        [
+          "observasse"
+        ],
+        [
+          "observasses"
+        ],
+        [
+          "observât"
+        ],
+        [
+          "observassions"
+        ],
+        [
+          "observassiez"
+        ],
+        [
+          "observassent"
+        ]
+      ],
+      "subjunctive_plus_que_parfait": [
+        [
+          "eusse observé"
+        ],
+        [
+          "eusses observé"
+        ],
+        [
+          "eût observé"
+        ],
+        [
+          "eussions observé"
+        ],
+        [
+          "eussiez observé"
+        ],
+        [
+          "eussent observé"
+        ]
+      ],
+      "imperative_present": [
+        [
+          "observe"
+        ],
+        [
+          "observons"
+        ],
+        [
+          "observez"
+        ]
+      ],
+      "present_participle": [
+        [
+          "observant"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "contempler",
+    "infinitive": "contempler",
+    "meaning": "じっくり眺める",
+    "level": "上級",
+    "type": "er",
+    "auxiliary": "avoir",
+    "pastParticiple": "contemplé",
+    "conjugations": {
+      "indicative_present": [
+        [
+          "contemple"
+        ],
+        [
+          "contemples"
+        ],
+        [
+          "contemple"
+        ],
+        [
+          "contemplons"
+        ],
+        [
+          "contemplez"
+        ],
+        [
+          "contemplent"
+        ]
+      ],
+      "indicative_passe_compose": [
+        [
+          "ai contemplé"
+        ],
+        [
+          "as contemplé"
+        ],
+        [
+          "a contemplé"
+        ],
+        [
+          "avons contemplé"
+        ],
+        [
+          "avez contemplé"
+        ],
+        [
+          "ont contemplé"
+        ]
+      ],
+      "indicative_imparfait": [
+        [
+          "contemplais"
+        ],
+        [
+          "contemplais"
+        ],
+        [
+          "contemplait"
+        ],
+        [
+          "contemplions"
+        ],
+        [
+          "contempliez"
+        ],
+        [
+          "contemplaient"
+        ]
+      ],
+      "indicative_plus_que_parfait": [
+        [
+          "avais contemplé"
+        ],
+        [
+          "avais contemplé"
+        ],
+        [
+          "avait contemplé"
+        ],
+        [
+          "avions contemplé"
+        ],
+        [
+          "aviez contemplé"
+        ],
+        [
+          "avaient contemplé"
+        ]
+      ],
+      "indicative_futur_simple": [
+        [
+          "contemplerai"
+        ],
+        [
+          "contempleras"
+        ],
+        [
+          "contemplera"
+        ],
+        [
+          "contemplerons"
+        ],
+        [
+          "contemplerez"
+        ],
+        [
+          "contempleront"
+        ]
+      ],
+      "indicative_futur_anterieur": [
+        [
+          "aurai contemplé"
+        ],
+        [
+          "auras contemplé"
+        ],
+        [
+          "aura contemplé"
+        ],
+        [
+          "aurons contemplé"
+        ],
+        [
+          "aurez contemplé"
+        ],
+        [
+          "auront contemplé"
+        ]
+      ],
+      "indicative_passe_simple": [
+        [
+          "contemplai"
+        ],
+        [
+          "contemplas"
+        ],
+        [
+          "contempla"
+        ],
+        [
+          "contemplâmes"
+        ],
+        [
+          "contemplâtes"
+        ],
+        [
+          "contemplèrent"
+        ]
+      ],
+      "indicative_passe_anterieur": [
+        [
+          "eus contemplé"
+        ],
+        [
+          "eus contemplé"
+        ],
+        [
+          "eut contemplé"
+        ],
+        [
+          "eûmes contemplé"
+        ],
+        [
+          "eûtes contemplé"
+        ],
+        [
+          "eurent contemplé"
+        ]
+      ],
+      "conditional_present": [
+        [
+          "contemplerais"
+        ],
+        [
+          "contemplerais"
+        ],
+        [
+          "contemplerait"
+        ],
+        [
+          "contemplerions"
+        ],
+        [
+          "contempleriez"
+        ],
+        [
+          "contempleraient"
+        ]
+      ],
+      "conditional_past": [
+        [
+          "aurais contemplé"
+        ],
+        [
+          "aurais contemplé"
+        ],
+        [
+          "aurait contemplé"
+        ],
+        [
+          "aurions contemplé"
+        ],
+        [
+          "auriez contemplé"
+        ],
+        [
+          "auraient contemplé"
+        ]
+      ],
+      "subjunctive_present": [
+        [
+          "contemple"
+        ],
+        [
+          "contemples"
+        ],
+        [
+          "contemple"
+        ],
+        [
+          "contemplions"
+        ],
+        [
+          "contempliez"
+        ],
+        [
+          "contemplent"
+        ]
+      ],
+      "subjunctive_past": [
+        [
+          "aie contemplé"
+        ],
+        [
+          "aies contemplé"
+        ],
+        [
+          "ait contemplé"
+        ],
+        [
+          "ayons contemplé"
+        ],
+        [
+          "ayez contemplé"
+        ],
+        [
+          "aient contemplé"
+        ]
+      ],
+      "subjunctive_imparfait": [
+        [
+          "contemplasse"
+        ],
+        [
+          "contemplasses"
+        ],
+        [
+          "contemplât"
+        ],
+        [
+          "contemplassions"
+        ],
+        [
+          "contemplassiez"
+        ],
+        [
+          "contemplassent"
+        ]
+      ],
+      "subjunctive_plus_que_parfait": [
+        [
+          "eusse contemplé"
+        ],
+        [
+          "eusses contemplé"
+        ],
+        [
+          "eût contemplé"
+        ],
+        [
+          "eussions contemplé"
+        ],
+        [
+          "eussiez contemplé"
+        ],
+        [
+          "eussent contemplé"
+        ]
+      ],
+      "imperative_present": [
+        [
+          "contemple"
+        ],
+        [
+          "contemplons"
+        ],
+        [
+          "contemplez"
+        ]
+      ],
+      "present_participle": [
+        [
+          "contemplant"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "finir",
+    "infinitive": "finir",
+    "meaning": "終える",
+    "level": "基本",
+    "type": "ir",
+    "auxiliary": "avoir",
+    "pastParticiple": "fini",
+    "conjugations": {
+      "indicative_present": [
+        [
+          "finis"
+        ],
+        [
+          "finis"
+        ],
+        [
+          "finit"
+        ],
+        [
+          "finissons"
+        ],
+        [
+          "finissez"
+        ],
+        [
+          "finissent"
+        ]
+      ],
+      "indicative_passe_compose": [
+        [
+          "ai fini"
+        ],
+        [
+          "as fini"
+        ],
+        [
+          "a fini"
+        ],
+        [
+          "avons fini"
+        ],
+        [
+          "avez fini"
+        ],
+        [
+          "ont fini"
+        ]
+      ],
+      "indicative_imparfait": [
+        [
+          "finissais"
+        ],
+        [
+          "finissais"
+        ],
+        [
+          "finissait"
+        ],
+        [
+          "finissions"
+        ],
+        [
+          "finissiez"
+        ],
+        [
+          "finissaient"
+        ]
+      ],
+      "indicative_plus_que_parfait": [
+        [
+          "avais fini"
+        ],
+        [
+          "avais fini"
+        ],
+        [
+          "avait fini"
+        ],
+        [
+          "avions fini"
+        ],
+        [
+          "aviez fini"
+        ],
+        [
+          "avaient fini"
+        ]
+      ],
+      "indicative_futur_simple": [
+        [
+          "finirai"
+        ],
+        [
+          "finiras"
+        ],
+        [
+          "finira"
+        ],
+        [
+          "finirons"
+        ],
+        [
+          "finirez"
+        ],
+        [
+          "finiront"
+        ]
+      ],
+      "indicative_futur_anterieur": [
+        [
+          "aurai fini"
+        ],
+        [
+          "auras fini"
+        ],
+        [
+          "aura fini"
+        ],
+        [
+          "aurons fini"
+        ],
+        [
+          "aurez fini"
+        ],
+        [
+          "auront fini"
+        ]
+      ],
+      "indicative_passe_simple": [
+        [
+          "finis"
+        ],
+        [
+          "finis"
+        ],
+        [
+          "finit"
+        ],
+        [
+          "finîmes"
+        ],
+        [
+          "finîtes"
+        ],
+        [
+          "finirent"
+        ]
+      ],
+      "indicative_passe_anterieur": [
+        [
+          "eus fini"
+        ],
+        [
+          "eus fini"
+        ],
+        [
+          "eut fini"
+        ],
+        [
+          "eûmes fini"
+        ],
+        [
+          "eûtes fini"
+        ],
+        [
+          "eurent fini"
+        ]
+      ],
+      "conditional_present": [
+        [
+          "finirais"
+        ],
+        [
+          "finirais"
+        ],
+        [
+          "finirait"
+        ],
+        [
+          "finirions"
+        ],
+        [
+          "finiriez"
+        ],
+        [
+          "finiraient"
+        ]
+      ],
+      "conditional_past": [
+        [
+          "aurais fini"
+        ],
+        [
+          "aurais fini"
+        ],
+        [
+          "aurait fini"
+        ],
+        [
+          "aurions fini"
+        ],
+        [
+          "auriez fini"
+        ],
+        [
+          "auraient fini"
+        ]
+      ],
+      "subjunctive_present": [
+        [
+          "finisse"
+        ],
+        [
+          "finisses"
+        ],
+        [
+          "finisse"
+        ],
+        [
+          "finissions"
+        ],
+        [
+          "finissiez"
+        ],
+        [
+          "finissent"
+        ]
+      ],
+      "subjunctive_past": [
+        [
+          "aie fini"
+        ],
+        [
+          "aies fini"
+        ],
+        [
+          "ait fini"
+        ],
+        [
+          "ayons fini"
+        ],
+        [
+          "ayez fini"
+        ],
+        [
+          "aient fini"
+        ]
+      ],
+      "subjunctive_imparfait": [
+        [
+          "finisse"
+        ],
+        [
+          "finisses"
+        ],
+        [
+          "finît"
+        ],
+        [
+          "finissions"
+        ],
+        [
+          "finissiez"
+        ],
+        [
+          "finissent"
+        ]
+      ],
+      "subjunctive_plus_que_parfait": [
+        [
+          "eusse fini"
+        ],
+        [
+          "eusses fini"
+        ],
+        [
+          "eût fini"
+        ],
+        [
+          "eussions fini"
+        ],
+        [
+          "eussiez fini"
+        ],
+        [
+          "eussent fini"
+        ]
+      ],
+      "imperative_present": [
+        [
+          "finis"
+        ],
+        [
+          "finissons"
+        ],
+        [
+          "finissez"
+        ]
+      ],
+      "present_participle": [
+        [
+          "finissant"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "vendre",
+    "infinitive": "vendre",
+    "meaning": "売る",
+    "level": "初級",
+    "type": "re",
+    "auxiliary": "avoir",
+    "pastParticiple": "vendu",
+    "conjugations": {
+      "indicative_present": [
+        [
+          "vends"
+        ],
+        [
+          "vends"
+        ],
+        [
+          "vend"
+        ],
+        [
+          "vendons"
+        ],
+        [
+          "vendez"
+        ],
+        [
+          "vendent"
+        ]
+      ],
+      "indicative_passe_compose": [
+        [
+          "ai vendu"
+        ],
+        [
+          "as vendu"
+        ],
+        [
+          "a vendu"
+        ],
+        [
+          "avons vendu"
+        ],
+        [
+          "avez vendu"
+        ],
+        [
+          "ont vendu"
+        ]
+      ],
+      "indicative_imparfait": [
+        [
+          "vendais"
+        ],
+        [
+          "vendais"
+        ],
+        [
+          "vendait"
+        ],
+        [
+          "vendions"
+        ],
+        [
+          "vendiez"
+        ],
+        [
+          "vendaient"
+        ]
+      ],
+      "indicative_plus_que_parfait": [
+        [
+          "avais vendu"
+        ],
+        [
+          "avais vendu"
+        ],
+        [
+          "avait vendu"
+        ],
+        [
+          "avions vendu"
+        ],
+        [
+          "aviez vendu"
+        ],
+        [
+          "avaient vendu"
+        ]
+      ],
+      "indicative_futur_simple": [
+        [
+          "vendrai"
+        ],
+        [
+          "vendras"
+        ],
+        [
+          "vendra"
+        ],
+        [
+          "vendrons"
+        ],
+        [
+          "vendrez"
+        ],
+        [
+          "vendront"
+        ]
+      ],
+      "indicative_futur_anterieur": [
+        [
+          "aurai vendu"
+        ],
+        [
+          "auras vendu"
+        ],
+        [
+          "aura vendu"
+        ],
+        [
+          "aurons vendu"
+        ],
+        [
+          "aurez vendu"
+        ],
+        [
+          "auront vendu"
+        ]
+      ],
+      "indicative_passe_simple": [
+        [
+          "vendis"
+        ],
+        [
+          "vendis"
+        ],
+        [
+          "vendit"
+        ],
+        [
+          "vendîmes"
+        ],
+        [
+          "vendîtes"
+        ],
+        [
+          "vendirent"
+        ]
+      ],
+      "indicative_passe_anterieur": [
+        [
+          "eus vendu"
+        ],
+        [
+          "eus vendu"
+        ],
+        [
+          "eut vendu"
+        ],
+        [
+          "eûmes vendu"
+        ],
+        [
+          "eûtes vendu"
+        ],
+        [
+          "eurent vendu"
+        ]
+      ],
+      "conditional_present": [
+        [
+          "vendrais"
+        ],
+        [
+          "vendrais"
+        ],
+        [
+          "vendrait"
+        ],
+        [
+          "vendrions"
+        ],
+        [
+          "vendriez"
+        ],
+        [
+          "vendraient"
+        ]
+      ],
+      "conditional_past": [
+        [
+          "aurais vendu"
+        ],
+        [
+          "aurais vendu"
+        ],
+        [
+          "aurait vendu"
+        ],
+        [
+          "aurions vendu"
+        ],
+        [
+          "auriez vendu"
+        ],
+        [
+          "auraient vendu"
+        ]
+      ],
+      "subjunctive_present": [
+        [
+          "vende"
+        ],
+        [
+          "vendes"
+        ],
+        [
+          "vende"
+        ],
+        [
+          "vendions"
+        ],
+        [
+          "vendiez"
+        ],
+        [
+          "vendent"
+        ]
+      ],
+      "subjunctive_past": [
+        [
+          "aie vendu"
+        ],
+        [
+          "aies vendu"
+        ],
+        [
+          "ait vendu"
+        ],
+        [
+          "ayons vendu"
+        ],
+        [
+          "ayez vendu"
+        ],
+        [
+          "aient vendu"
+        ]
+      ],
+      "subjunctive_imparfait": [
+        [
+          "vendisse"
+        ],
+        [
+          "vendisses"
+        ],
+        [
+          "vendît"
+        ],
+        [
+          "vendissions"
+        ],
+        [
+          "vendissiez"
+        ],
+        [
+          "vendissent"
+        ]
+      ],
+      "subjunctive_plus_que_parfait": [
+        [
+          "eusse vendu"
+        ],
+        [
+          "eusses vendu"
+        ],
+        [
+          "eût vendu"
+        ],
+        [
+          "eussions vendu"
+        ],
+        [
+          "eussiez vendu"
+        ],
+        [
+          "eussent vendu"
+        ]
+      ],
+      "imperative_present": [
+        [
+          "vends"
+        ],
+        [
+          "vendons"
+        ],
+        [
+          "vendez"
+        ]
+      ],
+      "present_participle": [
+        [
+          "vendant"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "aller",
+    "infinitive": "aller",
+    "meaning": "行く",
+    "level": "基本",
+    "type": "irregular",
+    "auxiliary": "être",
+    "pastParticiple": "allé",
+    "conjugations": {
+      "indicative_present": [
+        [
+          "vais"
+        ],
+        [
+          "vas"
+        ],
+        [
+          "va"
+        ],
+        [
+          "allons"
+        ],
+        [
+          "allez"
+        ],
+        [
+          "vont"
+        ]
+      ],
+      "indicative_passe_compose": [
+        [
+          "suis allé"
+        ],
+        [
+          "es allé"
+        ],
+        [
+          "est allé"
+        ],
+        [
+          "sommes allés"
+        ],
+        [
+          "êtes allés"
+        ],
+        [
+          "sont allés"
+        ]
+      ],
+      "indicative_imparfait": [
+        [
+          "allais"
+        ],
+        [
+          "allais"
+        ],
+        [
+          "allait"
+        ],
+        [
+          "allions"
+        ],
+        [
+          "alliez"
+        ],
+        [
+          "allaient"
+        ]
+      ],
+      "indicative_plus_que_parfait": [
+        [
+          "étais allé"
+        ],
+        [
+          "étais allé"
+        ],
+        [
+          "était allé"
+        ],
+        [
+          "étions allés"
+        ],
+        [
+          "étiez allés"
+        ],
+        [
+          "étaient allés"
+        ]
+      ],
+      "indicative_futur_simple": [
+        [
+          "irai"
+        ],
+        [
+          "iras"
+        ],
+        [
+          "ira"
+        ],
+        [
+          "irons"
+        ],
+        [
+          "irez"
+        ],
+        [
+          "iront"
+        ]
+      ],
+      "indicative_futur_anterieur": [
+        [
+          "serai allé"
+        ],
+        [
+          "seras allé"
+        ],
+        [
+          "sera allé"
+        ],
+        [
+          "serons allés"
+        ],
+        [
+          "serez allés"
+        ],
+        [
+          "seront allés"
+        ]
+      ],
+      "indicative_passe_simple": [
+        [
+          "allai"
+        ],
+        [
+          "allas"
+        ],
+        [
+          "alla"
+        ],
+        [
+          "allâmes"
+        ],
+        [
+          "allâtes"
+        ],
+        [
+          "allèrent"
+        ]
+      ],
+      "indicative_passe_anterieur": [
+        [
+          "fus allé"
+        ],
+        [
+          "fus allé"
+        ],
+        [
+          "fut allé"
+        ],
+        [
+          "fûmes allés"
+        ],
+        [
+          "fûtes allés"
+        ],
+        [
+          "furent allés"
+        ]
+      ],
+      "conditional_present": [
+        [
+          "irais"
+        ],
+        [
+          "irais"
+        ],
+        [
+          "irait"
+        ],
+        [
+          "irions"
+        ],
+        [
+          "iriez"
+        ],
+        [
+          "iraient"
+        ]
+      ],
+      "conditional_past": [
+        [
+          "serais allé"
+        ],
+        [
+          "serais allé"
+        ],
+        [
+          "serait allé"
+        ],
+        [
+          "serions allés"
+        ],
+        [
+          "seriez allés"
+        ],
+        [
+          "seraient allés"
+        ]
+      ],
+      "subjunctive_present": [
+        [
+          "aille"
+        ],
+        [
+          "ailles"
+        ],
+        [
+          "aille"
+        ],
+        [
+          "allions"
+        ],
+        [
+          "alliez"
+        ],
+        [
+          "aillent"
+        ]
+      ],
+      "subjunctive_past": [
+        [
+          "sois allé"
+        ],
+        [
+          "sois allé"
+        ],
+        [
+          "soit allé"
+        ],
+        [
+          "soyons allés"
+        ],
+        [
+          "soyez allés"
+        ],
+        [
+          "soient allés"
+        ]
+      ],
+      "subjunctive_imparfait": [
+        [
+          "allasse"
+        ],
+        [
+          "allasses"
+        ],
+        [
+          "allât"
+        ],
+        [
+          "allassions"
+        ],
+        [
+          "allassiez"
+        ],
+        [
+          "allassent"
+        ]
+      ],
+      "subjunctive_plus_que_parfait": [
+        [
+          "fusse allé"
+        ],
+        [
+          "fusses allé"
+        ],
+        [
+          "fût allé"
+        ],
+        [
+          "fussions allés"
+        ],
+        [
+          "fussiez allés"
+        ],
+        [
+          "fussent allés"
+        ]
+      ],
+      "imperative_present": [
+        [
+          "va"
+        ],
+        [
+          "allons"
+        ],
+        [
+          "allez"
+        ]
+      ],
+      "present_participle": [
+        [
+          "allant"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "être",
+    "infinitive": "être",
+    "meaning": "〜である",
+    "level": "基本",
+    "type": "irregular",
+    "auxiliary": "avoir",
+    "pastParticiple": "été",
+    "conjugations": {
+      "indicative_present": [
+        [
+          "suis"
+        ],
+        [
+          "es"
+        ],
+        [
+          "est"
+        ],
+        [
+          "sommes"
+        ],
+        [
+          "êtes"
+        ],
+        [
+          "sont"
+        ]
+      ],
+      "indicative_passe_compose": [
+        [
+          "ai été"
+        ],
+        [
+          "as été"
+        ],
+        [
+          "a été"
+        ],
+        [
+          "avons été"
+        ],
+        [
+          "avez été"
+        ],
+        [
+          "ont été"
+        ]
+      ],
+      "indicative_imparfait": [
+        [
+          "étais"
+        ],
+        [
+          "étais"
+        ],
+        [
+          "était"
+        ],
+        [
+          "étions"
+        ],
+        [
+          "étiez"
+        ],
+        [
+          "étaient"
+        ]
+      ],
+      "indicative_plus_que_parfait": [
+        [
+          "avais été"
+        ],
+        [
+          "avais été"
+        ],
+        [
+          "avait été"
+        ],
+        [
+          "avions été"
+        ],
+        [
+          "aviez été"
+        ],
+        [
+          "avaient été"
+        ]
+      ],
+      "indicative_futur_simple": [
+        [
+          "serai"
+        ],
+        [
+          "seras"
+        ],
+        [
+          "sera"
+        ],
+        [
+          "serons"
+        ],
+        [
+          "serez"
+        ],
+        [
+          "seront"
+        ]
+      ],
+      "indicative_futur_anterieur": [
+        [
+          "aurai été"
+        ],
+        [
+          "auras été"
+        ],
+        [
+          "aura été"
+        ],
+        [
+          "aurons été"
+        ],
+        [
+          "aurez été"
+        ],
+        [
+          "auront été"
+        ]
+      ],
+      "indicative_passe_simple": [
+        [
+          "fus"
+        ],
+        [
+          "fus"
+        ],
+        [
+          "fut"
+        ],
+        [
+          "fûmes"
+        ],
+        [
+          "fûtes"
+        ],
+        [
+          "furent"
+        ]
+      ],
+      "indicative_passe_anterieur": [
+        [
+          "eus été"
+        ],
+        [
+          "eus été"
+        ],
+        [
+          "eut été"
+        ],
+        [
+          "eûmes été"
+        ],
+        [
+          "eûtes été"
+        ],
+        [
+          "eurent été"
+        ]
+      ],
+      "conditional_present": [
+        [
+          "serais"
+        ],
+        [
+          "serais"
+        ],
+        [
+          "serait"
+        ],
+        [
+          "serions"
+        ],
+        [
+          "seriez"
+        ],
+        [
+          "seraient"
+        ]
+      ],
+      "conditional_past": [
+        [
+          "aurais été"
+        ],
+        [
+          "aurais été"
+        ],
+        [
+          "aurait été"
+        ],
+        [
+          "aurions été"
+        ],
+        [
+          "auriez été"
+        ],
+        [
+          "auraient été"
+        ]
+      ],
+      "subjunctive_present": [
+        [
+          "sois"
+        ],
+        [
+          "sois"
+        ],
+        [
+          "soit"
+        ],
+        [
+          "soyons"
+        ],
+        [
+          "soyez"
+        ],
+        [
+          "soient"
+        ]
+      ],
+      "subjunctive_past": [
+        [
+          "aie été"
+        ],
+        [
+          "aies été"
+        ],
+        [
+          "ait été"
+        ],
+        [
+          "ayons été"
+        ],
+        [
+          "ayez été"
+        ],
+        [
+          "aient été"
+        ]
+      ],
+      "subjunctive_imparfait": [
+        [
+          "fusse"
+        ],
+        [
+          "fusses"
+        ],
+        [
+          "fût"
+        ],
+        [
+          "fussions"
+        ],
+        [
+          "fussiez"
+        ],
+        [
+          "fussent"
+        ]
+      ],
+      "subjunctive_plus_que_parfait": [
+        [
+          "eusse été"
+        ],
+        [
+          "eusses été"
+        ],
+        [
+          "eût été"
+        ],
+        [
+          "eussions été"
+        ],
+        [
+          "eussiez été"
+        ],
+        [
+          "eussent été"
+        ]
+      ],
+      "imperative_present": [
+        [
+          "sois"
+        ],
+        [
+          "soyons"
+        ],
+        [
+          "soyez"
+        ]
+      ],
+      "present_participle": [
+        [
+          "étant"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "avoir",
+    "infinitive": "avoir",
+    "meaning": "持つ",
+    "level": "基本",
+    "type": "irregular",
+    "auxiliary": "avoir",
+    "pastParticiple": "eu",
+    "conjugations": {
+      "indicative_present": [
+        [
+          "ai"
+        ],
+        [
+          "as"
+        ],
+        [
+          "a"
+        ],
+        [
+          "avons"
+        ],
+        [
+          "avez"
+        ],
+        [
+          "ont"
+        ]
+      ],
+      "indicative_passe_compose": [
+        [
+          "ai eu"
+        ],
+        [
+          "as eu"
+        ],
+        [
+          "a eu"
+        ],
+        [
+          "avons eu"
+        ],
+        [
+          "avez eu"
+        ],
+        [
+          "ont eu"
+        ]
+      ],
+      "indicative_imparfait": [
+        [
+          "avais"
+        ],
+        [
+          "avais"
+        ],
+        [
+          "avait"
+        ],
+        [
+          "avions"
+        ],
+        [
+          "aviez"
+        ],
+        [
+          "avaient"
+        ]
+      ],
+      "indicative_plus_que_parfait": [
+        [
+          "avais eu"
+        ],
+        [
+          "avais eu"
+        ],
+        [
+          "avait eu"
+        ],
+        [
+          "avions eu"
+        ],
+        [
+          "aviez eu"
+        ],
+        [
+          "avaient eu"
+        ]
+      ],
+      "indicative_futur_simple": [
+        [
+          "aurai"
+        ],
+        [
+          "auras"
+        ],
+        [
+          "aura"
+        ],
+        [
+          "aurons"
+        ],
+        [
+          "aurez"
+        ],
+        [
+          "auront"
+        ]
+      ],
+      "indicative_futur_anterieur": [
+        [
+          "aurai eu"
+        ],
+        [
+          "auras eu"
+        ],
+        [
+          "aura eu"
+        ],
+        [
+          "aurons eu"
+        ],
+        [
+          "aurez eu"
+        ],
+        [
+          "auront eu"
+        ]
+      ],
+      "indicative_passe_simple": [
+        [
+          "eus"
+        ],
+        [
+          "eus"
+        ],
+        [
+          "eut"
+        ],
+        [
+          "eûmes"
+        ],
+        [
+          "eûtes"
+        ],
+        [
+          "eurent"
+        ]
+      ],
+      "indicative_passe_anterieur": [
+        [
+          "eus eu"
+        ],
+        [
+          "eus eu"
+        ],
+        [
+          "eut eu"
+        ],
+        [
+          "eûmes eu"
+        ],
+        [
+          "eûtes eu"
+        ],
+        [
+          "eurent eu"
+        ]
+      ],
+      "conditional_present": [
+        [
+          "aurais"
+        ],
+        [
+          "aurais"
+        ],
+        [
+          "aurait"
+        ],
+        [
+          "aurions"
+        ],
+        [
+          "auriez"
+        ],
+        [
+          "auraient"
+        ]
+      ],
+      "conditional_past": [
+        [
+          "aurais eu"
+        ],
+        [
+          "aurais eu"
+        ],
+        [
+          "aurait eu"
+        ],
+        [
+          "aurions eu"
+        ],
+        [
+          "auriez eu"
+        ],
+        [
+          "auraient eu"
+        ]
+      ],
+      "subjunctive_present": [
+        [
+          "aie"
+        ],
+        [
+          "aies"
+        ],
+        [
+          "ait"
+        ],
+        [
+          "ayons"
+        ],
+        [
+          "ayez"
+        ],
+        [
+          "aient"
+        ]
+      ],
+      "subjunctive_past": [
+        [
+          "aie eu"
+        ],
+        [
+          "aies eu"
+        ],
+        [
+          "ait eu"
+        ],
+        [
+          "ayons eu"
+        ],
+        [
+          "ayez eu"
+        ],
+        [
+          "aient eu"
+        ]
+      ],
+      "subjunctive_imparfait": [
+        [
+          "eusse"
+        ],
+        [
+          "eusses"
+        ],
+        [
+          "eût"
+        ],
+        [
+          "eussions"
+        ],
+        [
+          "eussiez"
+        ],
+        [
+          "eussent"
+        ]
+      ],
+      "subjunctive_plus_que_parfait": [
+        [
+          "eusse eu"
+        ],
+        [
+          "eusses eu"
+        ],
+        [
+          "eût eu"
+        ],
+        [
+          "eussions eu"
+        ],
+        [
+          "eussiez eu"
+        ],
+        [
+          "eussent eu"
+        ]
+      ],
+      "imperative_present": [
+        [
+          "aie"
+        ],
+        [
+          "ayons"
+        ],
+        [
+          "ayez"
+        ]
+      ],
+      "present_participle": [
+        [
+          "ayant"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "prendre",
+    "infinitive": "prendre",
+    "meaning": "取る・乗る",
+    "level": "初級",
+    "type": "irregular",
+    "auxiliary": "avoir",
+    "pastParticiple": "pris",
+    "conjugations": {
+      "indicative_present": [
+        [
+          "prends"
+        ],
+        [
+          "prends"
+        ],
+        [
+          "prend"
+        ],
+        [
+          "prenons"
+        ],
+        [
+          "prenez"
+        ],
+        [
+          "prennent"
+        ]
+      ],
+      "indicative_passe_compose": [
+        [
+          "ai pris"
+        ],
+        [
+          "as pris"
+        ],
+        [
+          "a pris"
+        ],
+        [
+          "avons pris"
+        ],
+        [
+          "avez pris"
+        ],
+        [
+          "ont pris"
+        ]
+      ],
+      "indicative_imparfait": [
+        [
+          "prenais"
+        ],
+        [
+          "prenais"
+        ],
+        [
+          "prenait"
+        ],
+        [
+          "prenions"
+        ],
+        [
+          "preniez"
+        ],
+        [
+          "prenaient"
+        ]
+      ],
+      "indicative_plus_que_parfait": [
+        [
+          "avais pris"
+        ],
+        [
+          "avais pris"
+        ],
+        [
+          "avait pris"
+        ],
+        [
+          "avions pris"
+        ],
+        [
+          "aviez pris"
+        ],
+        [
+          "avaient pris"
+        ]
+      ],
+      "indicative_futur_simple": [
+        [
+          "prendrai"
+        ],
+        [
+          "prendras"
+        ],
+        [
+          "prendra"
+        ],
+        [
+          "prendrons"
+        ],
+        [
+          "prendrez"
+        ],
+        [
+          "prendront"
+        ]
+      ],
+      "indicative_futur_anterieur": [
+        [
+          "aurai pris"
+        ],
+        [
+          "auras pris"
+        ],
+        [
+          "aura pris"
+        ],
+        [
+          "aurons pris"
+        ],
+        [
+          "aurez pris"
+        ],
+        [
+          "auront pris"
+        ]
+      ],
+      "indicative_passe_simple": [
+        [
+          "pris"
+        ],
+        [
+          "pris"
+        ],
+        [
+          "prit"
+        ],
+        [
+          "prîmes"
+        ],
+        [
+          "prîtes"
+        ],
+        [
+          "prirent"
+        ]
+      ],
+      "indicative_passe_anterieur": [
+        [
+          "eus pris"
+        ],
+        [
+          "eus pris"
+        ],
+        [
+          "eut pris"
+        ],
+        [
+          "eûmes pris"
+        ],
+        [
+          "eûtes pris"
+        ],
+        [
+          "eurent pris"
+        ]
+      ],
+      "conditional_present": [
+        [
+          "prendrais"
+        ],
+        [
+          "prendrais"
+        ],
+        [
+          "prendrait"
+        ],
+        [
+          "prendrions"
+        ],
+        [
+          "prendriez"
+        ],
+        [
+          "prendraient"
+        ]
+      ],
+      "conditional_past": [
+        [
+          "aurais pris"
+        ],
+        [
+          "aurais pris"
+        ],
+        [
+          "aurait pris"
+        ],
+        [
+          "aurions pris"
+        ],
+        [
+          "auriez pris"
+        ],
+        [
+          "auraient pris"
+        ]
+      ],
+      "subjunctive_present": [
+        [
+          "prenne"
+        ],
+        [
+          "prennes"
+        ],
+        [
+          "prenne"
+        ],
+        [
+          "prenions"
+        ],
+        [
+          "preniez"
+        ],
+        [
+          "prennent"
+        ]
+      ],
+      "subjunctive_past": [
+        [
+          "aie pris"
+        ],
+        [
+          "aies pris"
+        ],
+        [
+          "ait pris"
+        ],
+        [
+          "ayons pris"
+        ],
+        [
+          "ayez pris"
+        ],
+        [
+          "aient pris"
+        ]
+      ],
+      "subjunctive_imparfait": [
+        [
+          "prisse"
+        ],
+        [
+          "prisses"
+        ],
+        [
+          "prît"
+        ],
+        [
+          "prissions"
+        ],
+        [
+          "prissiez"
+        ],
+        [
+          "prissent"
+        ]
+      ],
+      "subjunctive_plus_que_parfait": [
+        [
+          "eusse pris"
+        ],
+        [
+          "eusses pris"
+        ],
+        [
+          "eût pris"
+        ],
+        [
+          "eussions pris"
+        ],
+        [
+          "eussiez pris"
+        ],
+        [
+          "eussent pris"
+        ]
+      ],
+      "imperative_present": [
+        [
+          "prends"
+        ],
+        [
+          "prenons"
+        ],
+        [
+          "prenez"
+        ]
+      ],
+      "present_participle": [
+        [
+          "prenant"
+        ]
+      ]
+    }
+  }
+]
