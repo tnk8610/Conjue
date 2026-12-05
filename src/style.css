@@ -9,3 +9,6 @@ html,body{overscroll-behavior:none;overflow-x:clip}
 
 .drawer{max-width:400px}
 .page-home .level{padding-block:clamp(4px,0.9dvh,10px)}
+
+/* Verb group descriptions */
+.verb-group-panel .line{padding:12px 0;gap:12px}.verb-group-copy{flex:1;min-width:0}.verb-group-copy strong{display:block;font-size:15px}.verb-group-copy small{line-height:1.45;overflow-wrap:anywhere}.verb-group-examples{font-style:italic}
