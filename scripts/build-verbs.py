@@ -39,6 +39,16 @@ def values(raw):
         return []
     return [raw]
 
+def verb_group(v):
+    raw = v.get("groupe")
+    if norm(v["verbe"]) in {"être", "avoir"}:
+        return 3
+    if type(raw) is int and raw in (1, 2, 3):
+        return raw
+    if isinstance(raw, str) and raw.strip() in {"1", "2", "3"}:
+        return int(raw)
+    return None
+
 def convert_verb(v, level, meaning, unknown):
     word = v['verbe']
     conj, people = {}, {}
@@ -76,7 +86,7 @@ def convert_verb(v, level, meaning, unknown):
             ps = [p for p in buckets if buckets[p]]
             if ps and k not in conj:
                 conj[k] = [buckets[p] for p in ps]; people[k] = ps
-    return dict(id=norm(word), infinitive=word, meaning=meaning, level=level, auxiliary=v.get('auxiliaire',''), pastParticiple=past, conjugations=conj, persons=people, hElision=h_elision)
+    return dict(id=norm(word), infinitive=word, meaning=meaning, level=level, group=verb_group(v), auxiliary=v.get('auxiliaire',''), pastParticiple=past, conjugations=conj, persons=people, hElision=h_elision)
 
 def build(root=ROOT):
     data = root/'data'
@@ -105,20 +115,22 @@ def build(root=ROOT):
             key = norm(v['verbe'])
             if key in source and source[key] != v: raise ValueError(f'Duplicate conjugation: {key}')
             source[key] = v
-    out=[]; missing=[]; empty=[]; unknown=set()
+    out=[]; missing=[]; empty=[]; unknown=set(); invalid_groups=[]
     for word, level in words.items():
         if word not in source:
             missing.append((word,level)); continue
+        if verb_group(source[word]) is None:
+            invalid_groups.append((word,level,source[word].get('groupe'))); continue
         v=convert_verb(source[word],level,translations[word],unknown)
         if not v['conjugations']: empty.append((word,level)); continue
         out.append(v)
     if not out: raise ValueError('No matching verbs')
     out.sort(key=lambda v:(LEVELS.index(v['level']),v['infinitive']))
-    report={'source_verbs':len(source),'flelex_verbs':len(words),'matched_verbs':len(out),'questions':sum(len(v['conjugations']) for v in out),'levels':{l:sum(v['level']==l for v in out) for l in LEVELS},'unmatched':missing,'no_supported_forms':empty,'unmapped_labels':sorted(unknown)}
+    report={'source_verbs':len(source),'flelex_verbs':len(words),'matched_verbs':len(out),'questions':sum(len(v['conjugations']) for v in out),'levels':{l:sum(v['level']==l for v in out) for l in LEVELS},'groups':{str(g):sum(v['group']==g for v in out) for g in (1,2,3)},'invalid_groups':invalid_groups,'unmatched':missing,'no_supported_forms':empty,'unmapped_labels':sorted(unknown)}
     dest=root/'src'/'verbs.json'; tmp=dest.with_suffix('.json.tmp')
     tmp.write_text(json.dumps(out,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8'); tmp.replace(dest)
     (data/'build-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    print(f'{len(out)} verbs, {report["questions"]} questions; unmatched: {len(missing)}, no supported forms: {len(empty)}')
+    print(f'{len(out)} verbs, {report["questions"]} questions; unmatched: {len(missing)}, no supported forms: {len(empty)}, invalid groups: {len(invalid_groups)}')
     print('Report: data/build-report.json')
     return report
 

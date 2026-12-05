@@ -11,6 +11,12 @@
     "C1": 432,
     "C2": 326
   },
+  "groups": {
+    "1": 2090,
+    "2": 138,
+    "3": 266
+  },
+  "invalid_groups": [],
   "unmatched": [
     [
       "absenter",

@@ -6,15 +6,17 @@ export const groups = [
 ] as const;
 export const tenses=groups.flatMap(([g,ts])=>ts.map(([id,n])=>({id,name:g==='分詞'?n:g+n,group:g})));
 export const levels=['A1','A2','B1','B2','C1','C2','苦手'];
-export type Verb={id:string;infinitive:string;meaning:string;level:string;auxiliary:string;pastParticiple:string;persons?:Record<string,string[]>;hElision?:boolean|null;conjugations:Record<string,string[][]>};
-export type Question={id:string;verbId:string;infinitive:string;meaning:string;level:string;tense:string;solutions:string[][];personKeys?:string[];hElision?:boolean|null};
-export type Settings={tenses:string[];count:number;mode:'random'|'cycle'};
+export const verbGroups=[1,2,3] as const;
+export type VerbGroup=typeof verbGroups[number];
+export type Verb={id:string;infinitive:string;meaning:string;level:string;group:VerbGroup;auxiliary:string;pastParticiple:string;persons?:Record<string,string[]>;hElision?:boolean|null;conjugations:Record<string,string[][]>};
+export type Question={id:string;verbId:string;infinitive:string;meaning:string;level:string;group:VerbGroup;tense:string;solutions:string[][];personKeys?:string[];hElision?:boolean|null};
+export type Settings={verbGroups:VerbGroup[];tenses:string[];count:number;mode:'random'|'cycle'};
 export type Result={id:string;question:Question;answers:string[];correct:boolean[];date:string};
 export type Session={id:string;category:string;settings:Settings;questions:Question[];index:number;answers:string[];results:Result[];retry:boolean;finished:boolean};
-export function defaults():Settings{return {tenses:['indicative_present'],count:5,mode:'random'}}
-export function questionsFrom(verbs:Verb[]):Question[]{return verbs.flatMap(v=>Object.entries(v.conjugations).filter(([t,a])=>tenses.some(x=>x.id===t)&&a.length>0&&a.length<=fieldCount(t)&&(v.persons?.[t]?.length===a.length||a.length===fieldCount(t))&&a.every(x=>x.length&&x.every(y=>typeof y==='string'&&y.trim()))).map(([tense,solutions])=>({id:`${v.id}:${tense}`,verbId:v.id,infinitive:v.infinitive,meaning:v.meaning,level:v.level,tense,solutions,personKeys:v.persons?.[tense],hElision:v.hElision})));}
+export function defaults():Settings{return {verbGroups:[...verbGroups],tenses:['indicative_present'],count:5,mode:'random'}}
+export function questionsFrom(verbs:Verb[]):Question[]{return verbs.flatMap(v=>Object.entries(v.conjugations).filter(([t,a])=>tenses.some(x=>x.id===t)&&a.length>0&&a.length<=fieldCount(t)&&(v.persons?.[t]?.length===a.length||a.length===fieldCount(t))&&a.every(x=>x.length&&x.every(y=>typeof y==='string'&&y.trim()))).map(([tense,solutions])=>({id:`${v.id}:${tense}`,verbId:v.id,infinitive:v.infinitive,meaning:v.meaning,level:v.level,group:v.group,tense,solutions,personKeys:v.persons?.[tense],hElision:v.hElision})));}
 export function fieldCount(t:string){return t==='imperative_present'?3:t==='present_participle'?1:6}
-export function candidates(all:Question[],category:string,s:Settings,weak:string[]){return all.filter(q=>(category==='苦手'?weak.includes(q.id):q.level===category)&&s.tenses.includes(q.tense))}
+export function candidates(all:Question[],category:string,s:Settings,weak:string[]){return all.filter(q=>(category==='苦手'?weak.includes(q.id):q.level===category)&&s.tenses.includes(q.tense)&&s.verbGroups.includes(q.group))}
 export function shuffle<T>(items:T[],rng=Math.random):T[]{const a=[...items];for(let i=a.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a;}
 export function draw(pool:Question[],s:Settings,checks:string[],rng=Math.random){if(!pool.length)return {questions:[],checks:[...checks]};if(s.mode==='random')return {questions:shuffle(Array.from({length:s.count},()=>pool[Math.floor(rng()*pool.length)]),rng),checks:[...checks]};let remaining=pool.filter(q=>!checks.includes(q.id));let updated=[...checks];if(!remaining.length){const ids=new Set(pool.map(q=>q.id));updated=checks.filter(id=>!ids.has(id));remaining=pool}return {questions:shuffle(remaining,rng).slice(0,s.count),checks:updated};}
 export function normalize(s:string){return s.normalize('NFC').toLowerCase().trim().replace(/[’‘]/g,"'").replace(/\s+/g,' ')}

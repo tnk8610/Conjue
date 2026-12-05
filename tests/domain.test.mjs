@@ -11,5 +11,18 @@ import {questionsFrom,levels} from '../src/domain.ts';
 test('defective verb uses only available persons',()=>{const [q]=questionsFrom([{id:'falloir',infinitive:'falloir',meaning:'必要である',level:'A1',conjugations:{indicative_present:[['faut']]},persons:{indicative_present:['il']}}]);assert.deepEqual(persons(q),['il']);assert.deepEqual(grade(q,['faut']),[true]);assert.deepEqual(grade(q,['']),[false]);assert.equal(levels.length,7)});
 
 import {candidates} from '../src/domain.ts';
-test('all verb types included even with legacy empty type filter',()=>{const p=['er','ir','re','irregular'].map((type,i)=>({id:String(i),level:'A1',tense:'indicative_present',type}));assert.equal(candidates(p,'A1',{...defaults(),types:[]},[]).length,4);assert.equal(candidates(p,'苦手',defaults(),['1']).length,1);assert.equal(candidates(p,'A2',defaults(),[]).length,0);assert.equal(candidates(p,'A1',{...defaults(),tenses:[]},[]).length,0);assert.equal('types' in defaults(),false)});
+test('three independent source group filters, including weak pool',()=>{const p=[1,2,3].map((group,i)=>({id:String(i),level:'A1',tense:'indicative_present',group}));assert.equal(candidates(p,'A1',defaults(),[]).length,3);assert.deepEqual(candidates(p,'A1',{...defaults(),verbGroups:[2,3]},[]).map(q=>q.group),[2,3]);assert.equal(candidates(p,'A1',{...defaults(),verbGroups:[]},[]).length,0);assert.equal(candidates(p,'苦手',{...defaults(),verbGroups:[2]},['0','1']).length,1);assert.equal(candidates(p,'A2',defaults(),[]).length,0);assert.equal(candidates(p,'A1',{...defaults(),tenses:[]},[]).length,0);assert.equal('types' in defaults(),false)});
+test('source group survives question generation',()=>{const [q]=questionsFrom([{id:'finir',infinitive:'finir',meaning:'終える',level:'A1',group:2,conjugations:{indicative_present:[['finis']]},persons:{indicative_present:['je']}}]);assert.equal(q.group,2)});
 test('source h elision applies to other tenses',()=>{const q={tense:'indicative_imparfait',solutions:[['hésitais']],hElision:true};assert.equal(persons(q,['hésitais'])[0],"j'");assert.equal(persons({...q,hElision:false},['haïssais'])[0],'je');assert.equal(persons(q,['avais'])[0],"j'")});
+
+import * as domain from '../src/domain.ts';
+import {readFileSync} from 'node:fs';
+test('UI and storage named domain imports exist',()=>{
+ for(const file of ['main.tsx','storage.ts']){
+  const source=readFileSync(new URL('../src/'+file,import.meta.url),'utf8');
+  const match=source.match(/import\s*\{([^}]+)\}\s*from\s*['"]\.\/domain['"]/);
+  assert.ok(match,file);
+  for(const name of match[1].split(',').map(x=>x.trim()).filter(x=>x&&!x.startsWith('type '))) assert.ok(name in domain,`${file}: missing export ${name}`);
+ }
+ assert.deepEqual(domain.verbGroups,[1,2,3]);
+});
