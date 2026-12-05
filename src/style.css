@@ -17,3 +17,5 @@ html,body{overscroll-behavior:none;overflow-x:clip}
 .countpanel{display:grid;gap:12px;padding:14px}.countsummary{text-align:center;display:grid;gap:4px;padding:6px 0}.countsummary strong{font-size:1.6rem;color:var(--accent)}.countpanel .counter{gap:10px}.countpanel .counter input{width:clamp(90px,38%,160px);min-width:0;font-size:24px}.countpanel .counter button{flex-shrink:0}
 
 .quiz-actions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:8px;flex:none}.page-quiz .quiz-actions button{width:100%;min-width:0;min-height:38px;padding:8px;font-size:14px}
+
+.word-toggle,.speaker{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
